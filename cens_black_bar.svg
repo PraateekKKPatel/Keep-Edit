@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_censblackbar_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="4" dy="7" stdDeviation="3" flood-color="#000" flood-opacity="0.45" /></filter></defs>
+  <style>.ke_censblackbar_s { transform-origin: 120px 120px; animation: ke_censblackbar_sl 1.40s cubic-bezier(0.34,1.56,0.64,1) infinite; } @keyframes ke_censblackbar_sl { 0%, 100% { transform: rotate(-4deg) scale(0.95); } 45% { transform: rotate(-2deg) scale(1.06); } }</style>
+  <g class="ke_censblackbar_s" filter="url(#ke_censblackbar_sh)">
+    <rect x="14" y="84" width="212" height="72" rx="8" fill="#090B10" stroke="#FF2D55" stroke-width="6" />
+    <text x="120" y="133" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="900" font-size="38" letter-spacing="3" fill="#FFFFFF">CENSORED</text>
+  </g>
+</svg>

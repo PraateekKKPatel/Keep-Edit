@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_arrloophanddrawn_sh" x="-15%" y="-15%" width="130%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#000" flood-opacity="0.4" /></filter></defs>
+  <style>
+    .ke_arrloophanddrawn_s { stroke-dasharray: 380; stroke-dashoffset: 380; animation: ke_arrloophanddrawn_dr 1.80s ease-in-out infinite; }
+    @keyframes ke_arrloophanddrawn_dr { 0% { stroke-dashoffset: 380; } 58%, 88% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 380; } }
+  </style>
+  <g filter="url(#ke_arrloophanddrawn_sh)" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path class="ke_arrloophanddrawn_s" d="M36 168 C78 164, 134 114, 108 82 C88 58, 66 96, 106 116 C142 134, 174 110, 198 68" />
+    <path d="M170 66 L200 64 L198 96" />
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_doodsquigglyunderline_sh" x="-15%" y="-15%" width="130%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="2" flood-color="#000" flood-opacity="0.3" /></filter></defs>
+  <style>
+    .ke_doodsquigglyunderline_s { stroke-dasharray: 240; stroke-dashoffset: 240; animation: ke_doodsquigglyunderline_dr 1.50s ease-out infinite; }
+    .ke_doodsquigglyunderline_j { transform-origin: 120px 120px; animation: ke_doodsquigglyunderline_bl 0.45s steps(3) infinite; }
+    @keyframes ke_doodsquigglyunderline_dr { 0% { stroke-dashoffset: 240; } 55%, 86% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 240; } }
+    @keyframes ke_doodsquigglyunderline_bl { 0% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } 100% { transform: rotate(-1deg); } }
+  </style>
+  <g class="ke_doodsquigglyunderline_j" filter="url(#ke_doodsquigglyunderline_sh)" fill="none" stroke-linecap="round">
+    <path class="ke_doodsquigglyunderline_s" d="M24 104 Q56 86 88 104 T152 104 T216 104" stroke="#00E5FF" stroke-width="11" />
+    <path class="ke_doodsquigglyunderline_s" d="M36 138 Q68 122 100 138 T164 138 T206 138" stroke="#FFFFFF" stroke-width="8" />
+  </g>
+</svg>

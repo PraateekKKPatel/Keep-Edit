@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_socsharearrow_gl" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="4" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs>
+  <style>.ke_socsharearrow_a { animation: ke_socsharearrow_m 1.30s cubic-bezier(0.34,1.56,0.64,1) infinite; } @keyframes ke_socsharearrow_m { 0%, 100% { transform: translate(0,0); } 50% { transform: translate(12px,-8px); } }</style>
+  <g class="ke_socsharearrow_a" filter="url(#ke_socsharearrow_gl)">
+    <path d="M40 184 C44 118, 86 88, 136 88 V52 L204 112 L136 172 V134 C96 134, 68 152, 40 184 Z" fill="#00E5FF" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round" />
+  </g>
+</svg>

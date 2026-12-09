@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_arrneonzigzag_gl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs>
+  <style>.ke_arrneonzigzag_s { stroke-dasharray: 290; stroke-dashoffset: 290; animation: ke_arrneonzigzag_dr 1.50s ease-out infinite; } @keyframes ke_arrneonzigzag_dr { 0% { stroke-dashoffset: 290; } 55%, 86% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 290; } }</style>
+  <g filter="url(#ke_arrneonzigzag_gl)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <polyline class="ke_arrneonzigzag_s" points="28,162 76,94 114,136 164,74 198,84" stroke="#00E5FF" stroke-width="14" />
+    <polyline class="ke_arrneonzigzag_s" points="28,162 76,94 114,136 164,74 198,84" stroke="#FFFFFF" stroke-width="5" />
+    <polyline points="172,56 204,84 176,114" stroke="#00E5FF" stroke-width="12" />
+  </g>
+</svg>

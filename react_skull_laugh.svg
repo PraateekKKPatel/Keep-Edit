@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_reactskulllaugh_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="4" dy="6" stdDeviation="3" flood-color="#000" flood-opacity="0.45" /></filter></defs>
+  <style>.ke_reactskulllaugh_sk { transform-origin: 120px 124px; animation: ke_reactskulllaugh_w 0.95s ease-in-out infinite; } @keyframes ke_reactskulllaugh_w { 0%, 100% { transform: rotate(-8deg) scale(0.96); } 50% { transform: rotate(8deg) scale(1.06); } }</style>
+  <g class="ke_reactskulllaugh_sk" filter="url(#ke_reactskulllaugh_sh)">
+    <path d="M56 112 C56 66, 84 40, 120 40 C156 40, 184 66, 184 112 C184 138, 170 156, 156 164 V192 H84 V164 C70 156, 56 138, 56 112 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="7" stroke-linejoin="round" />
+    <circle cx="94" cy="112" r="18" fill="#0F172A" />
+    <circle cx="146" cy="112" r="18" fill="#0F172A" />
+    <polygon points="120,130 112,148 128,148" fill="#0F172A" />
+    <line x1="104" y1="168" x2="104" y2="190" stroke="#0F172A" stroke-width="6" />
+    <line x1="120" y1="168" x2="120" y2="190" stroke="#0F172A" stroke-width="6" />
+    <line x1="136" y1="168" x2="136" y2="190" stroke="#0F172A" stroke-width="6" />
+  </g>
+</svg>

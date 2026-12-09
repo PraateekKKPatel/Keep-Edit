@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_censcomicswear_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="4" dy="6" stdDeviation="3" flood-color="#000" flood-opacity="0.45" /></filter></defs>
+  <style>.ke_censcomicswear_s { transform-origin: 120px 120px; animation: ke_censcomicswear_shk 0.75s steps(4) infinite; } @keyframes ke_censcomicswear_shk { 0%, 100% { transform: translate(0,0); } 33% { transform: translate(-4px,2px); } 66% { transform: translate(4px,-2px); } }</style>
+  <g class="ke_censcomicswear_s" filter="url(#ke_censcomicswear_sh)">
+    <path d="M24 72 H216 V154 H96 L64 188 L72 154 H24 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="7" stroke-linejoin="round" />
+    <text x="120" y="128" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="900" font-size="38" fill="#FF2D55">@$#%&amp;!</text>
+  </g>
+</svg>

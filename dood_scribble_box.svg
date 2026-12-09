@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_doodscribblebox_sh" x="-15%" y="-15%" width="130%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="2" flood-color="#000" flood-opacity="0.3" /></filter></defs>
+  <style>
+    .ke_doodscribblebox_s { stroke-dasharray: 680; stroke-dashoffset: 680; animation: ke_doodscribblebox_dr 1.80s ease-out infinite; }
+    .ke_doodscribblebox_j { transform-origin: 120px 120px; animation: ke_doodscribblebox_bl 0.45s steps(3) infinite; }
+    @keyframes ke_doodscribblebox_dr { 0% { stroke-dashoffset: 680; } 58%, 88% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 680; } }
+    @keyframes ke_doodscribblebox_bl { 0% { transform: rotate(-1.5deg); } 50% { transform: rotate(1.5deg); } 100% { transform: rotate(-1deg); } }
+  </style>
+  <g class="ke_doodscribblebox_j" filter="url(#ke_doodscribblebox_sh)">
+    <path class="ke_doodscribblebox_s" d="M36 44 L204 38 L198 202 L40 196 Z" fill="none" stroke="#FF6B00" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

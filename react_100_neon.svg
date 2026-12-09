@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_react100neon_gl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs>
+  <style>.ke_react100neon_n { animation: ke_react100neon_f 1.30s steps(4) infinite; } @keyframes ke_react100neon_f { 0%, 100% { opacity: 1; } 48% { opacity: 0.6; } 55% { opacity: 1; } }</style>
+  <g class="ke_react100neon_n" filter="url(#ke_react100neon_gl)">
+    <text x="120" y="138" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-style="italic" font-size="94" fill="none" stroke="#FF2D55" stroke-width="10">100</text>
+    <text x="120" y="138" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-style="italic" font-size="94" fill="none" stroke="#FFFFFF" stroke-width="3">100</text>
+    <line x1="40" y1="164" x2="200" y2="156" stroke="#FF2D55" stroke-width="10" stroke-linecap="round" />
+    <line x1="50" y1="184" x2="190" y2="176" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+  </g>
+</svg>

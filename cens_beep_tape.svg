@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <pattern id="ke_censbeeptape_hz" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="12" height="24" fill="#FACC15" /><rect x="12" width="12" height="24" fill="#0F172A" />
+    </pattern>
+    <filter id="ke_censbeeptape_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="3" dy="6" stdDeviation="3" flood-color="#000" flood-opacity="0.45" /></filter>
+  </defs>
+  <style>.ke_censbeeptape_t { transform-origin: 120px 120px; animation: ke_censbeeptape_s 0.90s steps(3) infinite; } @keyframes ke_censbeeptape_s { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(-2deg) scale(1.04); } }</style>
+  <g class="ke_censbeeptape_t" filter="url(#ke_censbeeptape_sh)">
+    <rect x="16" y="84" width="208" height="72" rx="10" fill="url(#ke_censbeeptape_hz)" stroke="#FFFFFF" stroke-width="6" />
+    <rect x="52" y="96" width="136" height="48" rx="8" fill="#0F172A" />
+    <text x="120" y="132" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="900" font-size="34" fill="#FACC15">*BEEP!*</text>
+  </g>
+</svg>

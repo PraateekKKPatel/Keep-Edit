@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_doodsparklecrown_gl" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="4" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs>
+  <style>.ke_doodsparklecrown_j { transform-origin: 120px 126px; animation: ke_doodsparklecrown_bl 0.55s steps(3) infinite; } @keyframes ke_doodsparklecrown_bl { 0% { transform: rotate(-3deg) translateY(2px); } 50% { transform: rotate(3deg) translateY(-4px); } 100% { transform: rotate(-1deg); } }</style>
+  <g class="ke_doodsparklecrown_j" filter="url(#ke_doodsparklecrown_gl)" fill="none" stroke="#FACC15" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M48 164 L36 86 L86 122 L120 66 L154 122 L204 86 L192 164 Z" />
+    <line x1="48" y1="184" x2="192" y2="184" />
+    <circle cx="120" cy="46" r="6" fill="#FFFFFF" stroke="none" />
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_doodhighlighterswipe_gl" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="2" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs>
+  <style>
+    .ke_doodhighlighterswipe_s { stroke-dasharray: 220; stroke-dashoffset: 220; animation: ke_doodhighlighterswipe_dr 1.60s ease-out infinite; }
+    .ke_doodhighlighterswipe_j { transform-origin: 120px 120px; animation: ke_doodhighlighterswipe_bl 0.45s steps(3) infinite; }
+    @keyframes ke_doodhighlighterswipe_dr { 0% { stroke-dashoffset: 220; } 52%, 86% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 220; } }
+    @keyframes ke_doodhighlighterswipe_bl { 0% { transform: rotate(-1.5deg); } 50% { transform: rotate(1.5deg); } 100% { transform: rotate(-1deg); } }
+  </style>
+  <g class="ke_doodhighlighterswipe_j" filter="url(#ke_doodhighlighterswipe_gl)">
+    <path class="ke_doodhighlighterswipe_s" d="M24 124 Q120 110 216 122" fill="none" stroke="#FACC15" stroke-opacity="0.72" stroke-width="46" />
+  </g>
+</svg>

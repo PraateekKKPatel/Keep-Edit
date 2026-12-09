@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <filter id="ke_arrchalkred_ch" x="-15%" y="-15%" width="130%" height="130%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.12" numOctaves="2" seed="4" result="n" />
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3" />
+    </filter>
+  </defs>
+  <style>
+    .ke_arrchalkred_s { stroke-dasharray: 260; stroke-dashoffset: 260; animation: ke_arrchalkred_dr 1.60s ease-out infinite; }
+    @keyframes ke_arrchalkred_dr { 0% { stroke-dashoffset: 260; } 55%, 85% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 260; } }
+  </style>
+  <g filter="url(#ke_arrchalkred_ch)" fill="none" stroke="#FF2D55" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <path class="ke_arrchalkred_s" d="M38 178 C54 98, 114 66, 192 84" />
+    <path d="M162 56 L198 84 L168 118" />
+  </g>
+</svg>
