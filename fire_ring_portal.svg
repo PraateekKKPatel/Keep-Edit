@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <radialGradient id="ke_fireringportal_ringAura" cx="50%" cy="50%" r="50%">
+      <stop offset="48%" stop-color="#FF6B00" stop-opacity="0" />
+      <stop offset="72%" stop-color="#FF6B00" stop-opacity="0.65" />
+      <stop offset="86%" stop-color="#FFE066" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#FF3D00" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ke_fireringportal_arcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="35%" stop-color="#FFD166" />
+      <stop offset="75%" stop-color="#FF6B00" />
+      <stop offset="100%" stop-color="#DC2626" />
+    </linearGradient>
+    <filter id="ke_fireringportal_portalFx" x="-35%" y="-35%" width="170%" height="170%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="9" result="turb" />
+      <feDisplacementMap in="SourceGraphic" in2="turb" scale="4.5" xChannelSelector="R" yChannelSelector="G" result="disp" />
+      <feGaussianBlur in="disp" stdDeviation="6.5" result="wide" />
+      <feGaussianBlur in="disp" stdDeviation="2" result="tight" />
+      <feMerge>
+        <feMergeNode in="wide" />
+        <feMergeNode in="tight" />
+        <feMergeNode in="disp" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_fireringportal_screen { mix-blend-mode: screen; }
+    .ke_fireringportal_spinCW {
+      transform-origin: 120px 120px;
+      animation: ke_fireringportal_rotCW 2.80s linear infinite;
+    }
+    .ke_fireringportal_spinCCW {
+      transform-origin: 120px 120px;
+      animation: ke_fireringportal_rotCCW 3.60s linear infinite;
+    }
+    .ke_fireringportal_sparks {
+      transform-origin: 120px 120px;
+      animation: ke_fireringportal_rotCW 1.40s linear infinite;
+    }
+    .ke_fireringportal_breathe {
+      transform-origin: 120px 120px;
+      animation: ke_fireringportal_pulse 1.20s ease-in-out infinite;
+    }
+    @keyframes ke_fireringportal_rotCW {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes ke_fireringportal_rotCCW {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes ke_fireringportal_pulse {
+      0%, 100% { transform: scale(0.98); opacity: 0.88; }
+      50% { transform: scale(1.04); opacity: 1; }
+    }
+  </style>
+  <!-- Ambient radial portal glow -->
+  <circle class="ke_fireringportal_breathe ke_fireringportal_screen" cx="120" cy="120" r="102" fill="url(#ke_fireringportal_ringAura)" />
+  <g filter="url(#ke_fireringportal_portalFx)">
+    <!-- Outer turbulent fire ring -->
+    <g class="ke_fireringportal_spinCW">
+      <circle cx="120" cy="120" r="72" fill="none" stroke="url(#ke_fireringportal_arcGrad)" stroke-width="12" stroke-dasharray="140 28 96 22 110 56" stroke-linecap="round" />
+      <circle cx="120" cy="120" r="78" fill="none" stroke="#FF6B00" stroke-width="5" stroke-dasharray="54 38 72 44" stroke-linecap="round" opacity="0.85" />
+    </g>
+    <!-- Counter-rotating hot inner plasma ring -->
+    <g class="ke_fireringportal_spinCCW ke_fireringportal_screen">
+      <circle cx="120" cy="120" r="66" fill="none" stroke="#FFF3B0" stroke-width="4.5" stroke-dasharray="90 40 60 35" stroke-linecap="round" />
+      <circle cx="120" cy="120" r="71" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="48 64" stroke-linecap="round" />
+    </g>
+    <!-- Tangential spark spray -->
+    <g class="ke_fireringportal_sparks ke_fireringportal_screen">
+      <line x1="186" y1="90" x2="210" y2="66" stroke="#FFE169" stroke-width="3.2" stroke-linecap="round" />
+      <line x1="54" y1="150" x2="30" y2="174" stroke="#FFE169" stroke-width="3.2" stroke-linecap="round" />
+      <line x1="90" y1="54" x2="66" y2="30" stroke="#FF9F1C" stroke-width="2.8" stroke-linecap="round" />
+      <line x1="150" y1="186" x2="174" y2="210" stroke="#FF9F1C" stroke-width="2.8" stroke-linecap="round" />
+      <circle cx="204" cy="112" r="3.2" fill="#FFFFFF" />
+      <circle cx="36" cy="128" r="3" fill="#FFF3B0" />
+      <circle cx="128" cy="36" r="2.8" fill="#FFE169" />
+      <circle cx="112" cy="204" r="3.2" fill="#FFFFFF" />
+    </g>
+  </g>
+</svg>

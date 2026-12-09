@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <radialGradient id="ke_firepurpleinferno_halo" cx="50%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#F5D0FE" stop-opacity="0.9" />
+      <stop offset="42%" stop-color="#A855F7" stop-opacity="0.62" />
+      <stop offset="76%" stop-color="#DB2777" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#6B21A8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ke_firepurpleinferno_outer" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#4C1D95" />
+      <stop offset="38%" stop-color="#A855F7" />
+      <stop offset="76%" stop-color="#EC4899" />
+      <stop offset="100%" stop-color="#FDF4FF" />
+    </linearGradient>
+    <linearGradient id="ke_firepurpleinferno_inner" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#D946EF" />
+      <stop offset="55%" stop-color="#F5D0FE" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+    <filter id="ke_firepurpleinferno_inferno" x="-40%" y="-40%" width="180%" height="180%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.032 0.06" numOctaves="2" seed="14" result="turb" />
+      <feDisplacementMap in="SourceGraphic" in2="turb" scale="6" xChannelSelector="R" yChannelSelector="G" result="disp" />
+      <feGaussianBlur in="disp" stdDeviation="8" result="wide" />
+      <feGaussianBlur in="disp" stdDeviation="2.4" result="tight" />
+      <feMerge>
+        <feMergeNode in="wide" />
+        <feMergeNode in="tight" />
+        <feMergeNode in="disp" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_firepurpleinferno_screen { mix-blend-mode: screen; }
+    .ke_firepurpleinferno_body {
+      transform-origin: 120px 202px;
+      animation: ke_firepurpleinferno_lick 1.25s ease-in-out infinite;
+    }
+    .ke_firepurpleinferno_core {
+      transform-origin: 120px 196px;
+      animation: ke_firepurpleinferno_lickCore 0.90s ease-in-out infinite;
+    }
+    .ke_firepurpleinferno_wispL {
+      transform-origin: 86px 150px;
+      animation: ke_firepurpleinferno_wispUpL 1.50s ease-out infinite;
+    }
+    .ke_firepurpleinferno_wispR {
+      transform-origin: 156px 144px;
+      animation: ke_firepurpleinferno_wispUpR 1.65s ease-out 0.55s infinite;
+    }
+    @keyframes ke_firepurpleinferno_lick {
+      0%, 100% { transform: scaleX(1) scaleY(1) skewX(0deg); }
+      30% { transform: scaleX(0.93) scaleY(1.09) skewX(4deg); }
+      62% { transform: scaleX(1.06) scaleY(0.95) skewX(-4deg); }
+    }
+    @keyframes ke_firepurpleinferno_lickCore {
+      0%, 100% { transform: scale(1, 1) skewX(-2deg); }
+      50% { transform: scale(1.08, 1.12) skewX(3deg); }
+    }
+    @keyframes ke_firepurpleinferno_wispUpL {
+      0% { transform: translate(0, 12px) scale(0.6) rotate(0deg); opacity: 0; }
+      25% { opacity: 0.95; }
+      100% { transform: translate(-24px, -78px) scale(0.2) rotate(-25deg); opacity: 0; }
+    }
+    @keyframes ke_firepurpleinferno_wispUpR {
+      0% { transform: translate(0, 10px) scale(0.6) rotate(0deg); opacity: 0; }
+      25% { opacity: 0.95; }
+      100% { transform: translate(22px, -84px) scale(0.2) rotate(28deg); opacity: 0; }
+    }
+  </style>
+  <ellipse class="ke_firepurpleinferno_screen" cx="120" cy="148" rx="90" ry="88" fill="url(#ke_firepurpleinferno_halo)" />
+  <g filter="url(#ke_firepurpleinferno_inferno)">
+    <!-- Swirling mystic outer tongues -->
+    <path
+      class="ke_firepurpleinferno_body"
+      d="M120 206 C 68 206, 52 162, 66 116 C 72 96, 62 76, 74 58 C 82 78, 92 84, 98 92 C 94 58, 112 36, 118 20 C 132 42, 134 62, 142 80 C 154 68, 160 52, 164 42 C 176 68, 188 106, 174 152 C 164 186, 146 206, 120 206 Z"
+      fill="url(#ke_firepurpleinferno_outer)"
+    />
+    <!-- Luminous magenta/white spirit core -->
+    <path
+      class="ke_firepurpleinferno_core ke_firepurpleinferno_screen"
+      d="M120 198 C 92 198, 82 168, 90 138 C 96 116, 114 96, 120 72 C 130 98, 146 114, 150 144 C 154 174, 140 198, 120 198 Z"
+      fill="url(#ke_firepurpleinferno_inner)"
+    />
+    <ellipse class="ke_firepurpleinferno_core ke_firepurpleinferno_screen" cx="120" cy="166" rx="18" ry="28" fill="#FFFFFF" opacity="0.92" />
+  </g>
+  <!-- Arcane glowing wisps -->
+  <g class="ke_firepurpleinferno_screen" filter="url(#ke_firepurpleinferno_inferno)">
+    <path class="ke_firepurpleinferno_wispL" d="M78 134 Q 68 118, 82 104 Q 88 120, 78 134 Z" fill="#F0ABFC" />
+    <path class="ke_firepurpleinferno_wispR" d="M162 128 Q 174 112, 158 98 Q 152 114, 162 128 Z" fill="#E879F9" />
+  </g>
+</svg>

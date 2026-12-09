@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <radialGradient id="ke_lgtbokehfloat_orbA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="0.72" />
+      <stop offset="68%" stop-color="#FACC15" stop-opacity="0.46" />
+      <stop offset="90%" stop-color="#FFEC9F" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="ke_lgtbokehfloat_orbB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65" />
+      <stop offset="72%" stop-color="#FB923C" stop-opacity="0.38" />
+      <stop offset="92%" stop-color="#FDE68A" stop-opacity="0.68" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+    <filter id="ke_lgtbokehfloat_soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" />
+    </filter>
+    <filter id="ke_lgtbokehfloat_haze" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7.5" />
+    </filter>
+  </defs>
+  <style>
+    .ke_lgtbokehfloat_screen { mix-blend-mode: screen; }
+    .ke_lgtbokehfloat_f1 { animation: ke_lgtbokehfloat_drift1 3.00s ease-in-out infinite; }
+    .ke_lgtbokehfloat_f2 { animation: ke_lgtbokehfloat_drift2 3.50s ease-in-out infinite; }
+    .ke_lgtbokehfloat_f3 { animation: ke_lgtbokehfloat_drift3 2.60s ease-in-out infinite; }
+    @keyframes ke_lgtbokehfloat_drift1 {
+      0%, 100% { transform: translate(0px, 8px) scale(0.95); opacity: 0.72; }
+      50% { transform: translate(10px, -14px) scale(1.08); opacity: 1; }
+    }
+    @keyframes ke_lgtbokehfloat_drift2 {
+      0%, 100% { transform: translate(0px, -6px) scale(1.04); opacity: 0.85; }
+      50% { transform: translate(-12px, 12px) scale(0.9); opacity: 0.58; }
+    }
+    @keyframes ke_lgtbokehfloat_drift3 {
+      0%, 100% { transform: translate(-6px, 10px) scale(0.9); opacity: 0.65; }
+      50% { transform: translate(8px, -12px) scale(1.12); opacity: 0.96; }
+    }
+  </style>
+  <g class="ke_lgtbokehfloat_screen">
+    <!-- Background heavily blurred bokeh orbs -->
+    <g filter="url(#ke_lgtbokehfloat_haze)">
+      <circle class="ke_lgtbokehfloat_f2" cx="76" cy="96" r="46" fill="url(#ke_lgtbokehfloat_orbB)" />
+      <circle class="ke_lgtbokehfloat_f1" cx="164" cy="146" r="50" fill="url(#ke_lgtbokehfloat_orbA)" />
+    </g>
+    <!-- Mid-plane crisp lens bokeh discs -->
+    <g filter="url(#ke_lgtbokehfloat_soft)">
+      <circle class="ke_lgtbokehfloat_f1" cx="122" cy="112" r="38" fill="url(#ke_lgtbokehfloat_orbA)" />
+      <circle class="ke_lgtbokehfloat_f3" cx="68" cy="162" r="26" fill="url(#ke_lgtbokehfloat_orbA)" />
+      <circle class="ke_lgtbokehfloat_f2" cx="170" cy="76" r="28" fill="url(#ke_lgtbokehfloat_orbB)" />
+      <circle class="ke_lgtbokehfloat_f3" cx="116" cy="176" r="20" fill="url(#ke_lgtbokehfloat_orbB)" />
+      <circle class="ke_lgtbokehfloat_f1" cx="152" cy="114" r="14" fill="#FFFFFF" opacity="0.72" />
+      <circle class="ke_lgtbokehfloat_f2" cx="88" cy="68" r="12" fill="#FEF08A" opacity="0.78" />
+    </g>
+  </g>
+</svg>

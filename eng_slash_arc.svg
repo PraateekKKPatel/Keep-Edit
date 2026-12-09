@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ke_engslasharc_slashGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2D87" stop-opacity="0" />
+      <stop offset="28%" stop-color="#FF2D87" />
+      <stop offset="68%" stop-color="#FFBCD9" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+    <filter id="ke_engslasharc_slashFx" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="7.5" result="wide" />
+      <feGaussianBlur stdDeviation="2.2" result="tight" />
+      <feMerge>
+        <feMergeNode in="wide" />
+        <feMergeNode in="tight" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_engslasharc_screen { mix-blend-mode: screen; }
+    .ke_engslasharc_arcMain {
+      stroke-dasharray: 290;
+      stroke-dashoffset: 290;
+      animation: ke_engslasharc_sweep 1.05s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+    .ke_engslasharc_crescent {
+      transform-origin: 120px 120px;
+      animation: ke_engslasharc_blade 1.05s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+    .ke_engslasharc_spark {
+      animation: ke_engslasharc_fly 1.05s ease-out infinite;
+    }
+    @keyframes ke_engslasharc_sweep {
+      0% { stroke-dashoffset: 290; opacity: 0.2; }
+      38% { stroke-dashoffset: 0; opacity: 1; }
+      72% { stroke-dashoffset: -120; opacity: 0.9; }
+      100% { stroke-dashoffset: -290; opacity: 0; }
+    }
+    @keyframes ke_engslasharc_blade {
+      0% { transform: scale(0.76) rotate(-14deg); opacity: 0; }
+      32% { transform: scale(1.04) rotate(0deg); opacity: 1; }
+      75% { transform: scale(1.08) rotate(8deg); opacity: 0.85; }
+      100% { transform: scale(1.12) rotate(14deg); opacity: 0; }
+    }
+    @keyframes ke_engslasharc_fly {
+      0%, 22% { transform: translate(0, 0) scale(0.4); opacity: 0; }
+      45% { opacity: 1; }
+      100% { transform: translate(22px, -24px) scale(1.1); opacity: 0; }
+    }
+  </style>
+  <g filter="url(#ke_engslasharc_slashFx)">
+    <!-- Sweeping crescent energy blade -->
+    <path
+      class="ke_engslasharc_crescent"
+      d="M34 188 C 72 178, 128 144, 174 84 C 190 62, 200 44, 208 26 C 204 64, 184 114, 144 154 C 108 190, 68 202, 34 188 Z"
+      fill="url(#ke_engslasharc_slashGrad)"
+    />
+    <!-- Razor white stroke-dashoffset edge -->
+    <path
+      class="ke_engslasharc_arcMain ke_engslasharc_screen"
+      d="M34 188 C 88 168, 152 118, 206 28"
+      fill="none"
+      stroke="#FFFFFF"
+      stroke-width="7"
+      stroke-linecap="round"
+    />
+    <!-- Secondary speed echo -->
+    <path
+      class="ke_engslasharc_arcMain ke_engslasharc_screen"
+      d="M48 202 C 102 180, 166 130, 214 48"
+      fill="none"
+      stroke="#FFBCD9"
+      stroke-width="3.2"
+      stroke-linecap="round"
+      opacity="0.78"
+    />
+    <!-- Tip impact sparks -->
+    <g class="ke_engslasharc_spark ke_engslasharc_screen">
+      <circle cx="196" cy="48" r="4.5" fill="#FFFFFF" />
+      <line x1="168" y1="68" x2="188" y2="52" stroke="#FFBCD9" stroke-width="3" stroke-linecap="round" />
+      <circle cx="152" cy="126" r="3.4" fill="#FFFFFF" />
+    </g>
+  </g>
+</svg>

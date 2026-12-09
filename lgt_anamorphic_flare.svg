@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ke_lgtanamorphicflare_streak" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0" />
+      <stop offset="22%" stop-color="#00E5FF" stop-opacity="0.72" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="78%" stop-color="#FDE047" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="ke_lgtanamorphicflare_core" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="28%" stop-color="#FFFBEB" stop-opacity="0.92" />
+      <stop offset="58%" stop-color="#00E5FF" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="ke_lgtanamorphicflare_ghost" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDE047" stop-opacity="0.55" />
+      <stop offset="72%" stop-color="#00E5FF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0" />
+    </radialGradient>
+    <filter id="ke_lgtanamorphicflare_flareGlow" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="wide" />
+      <feGaussianBlur stdDeviation="2" result="tight" />
+      <feMerge>
+        <feMergeNode in="wide" />
+        <feMergeNode in="tight" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_lgtanamorphicflare_screen { mix-blend-mode: screen; }
+    .ke_lgtanamorphicflare_breathe {
+      transform-origin: 120px 120px;
+      animation: ke_lgtanamorphicflare_flarePulse 2.40s ease-in-out infinite;
+    }
+    .ke_lgtanamorphicflare_beam {
+      transform-origin: 120px 120px;
+      animation: ke_lgtanamorphicflare_stretch 2.40s ease-in-out infinite;
+    }
+    .ke_lgtanamorphicflare_drift {
+      animation: ke_lgtanamorphicflare_ghostMove 3.20s ease-in-out infinite;
+    }
+    @keyframes ke_lgtanamorphicflare_flarePulse {
+      0%, 100% { transform: scale(0.92); opacity: 0.85; }
+      50% { transform: scale(1.12); opacity: 1; }
+    }
+    @keyframes ke_lgtanamorphicflare_stretch {
+      0%, 100% { transform: scaleX(0.92) scaleY(0.88); opacity: 0.88; }
+      50% { transform: scaleX(1.06) scaleY(1.22); opacity: 1; }
+    }
+    @keyframes ke_lgtanamorphicflare_ghostMove {
+      0%, 100% { transform: translateX(-8px); opacity: 0.62; }
+      50% { transform: translateX(8px); opacity: 0.95; }
+    }
+  </style>
+  <g class="ke_lgtanamorphicflare_screen">
+    <!-- Secondary aperture lens ghosts -->
+    <g class="ke_lgtanamorphicflare_drift">
+      <circle cx="62" cy="120" r="22" fill="url(#ke_lgtanamorphicflare_ghost)" />
+      <circle cx="182" cy="120" r="16" fill="url(#ke_lgtanamorphicflare_ghost)" />
+      <circle cx="154" cy="120" r="9" fill="#FEF08A" opacity="0.45" />
+    </g>
+    <!-- Soft radial bloom core -->
+    <circle class="ke_lgtanamorphicflare_breathe" cx="120" cy="120" r="76" fill="url(#ke_lgtanamorphicflare_core)" />
+    <!-- Wide anamorphic horizontal streak -->
+    <g filter="url(#ke_lgtanamorphicflare_flareGlow)" class="ke_lgtanamorphicflare_beam">
+      <ellipse cx="120" cy="120" rx="112" ry="9" fill="url(#ke_lgtanamorphicflare_streak)" />
+      <ellipse cx="120" cy="120" rx="96" ry="3" fill="#FFFFFF" />
+      <!-- Subtle cross-glint vertical spike -->
+      <ellipse cx="120" cy="120" rx="3" ry="44" fill="url(#ke_lgtanamorphicflare_core)" opacity="0.82" />
+    </g>
+    <circle class="ke_lgtanamorphicflare_breathe" cx="120" cy="120" r="14" fill="#FFFFFF" />
+  </g>
+</svg>

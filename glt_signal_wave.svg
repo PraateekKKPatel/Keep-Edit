@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <filter id="ke_gltsignalwave_sigGlow" x="-30%" y="-40%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="wide" />
+      <feGaussianBlur stdDeviation="1.8" result="tight" />
+      <feMerge>
+        <feMergeNode in="wide" />
+        <feMergeNode in="tight" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_gltsignalwave_screen { mix-blend-mode: screen; }
+    .ke_gltsignalwave_waveA {
+      transform-origin: 120px 120px;
+      animation: ke_gltsignalwave_spikeA 1.10s steps(4) infinite;
+    }
+    .ke_gltsignalwave_waveB {
+      transform-origin: 120px 120px;
+      animation: ke_gltsignalwave_spikeB 0.82s steps(3) infinite;
+    }
+    .ke_gltsignalwave_draw {
+      stroke-dasharray: 280;
+      animation: ke_gltsignalwave_scan 1.50s linear infinite;
+    }
+    @keyframes ke_gltsignalwave_spikeA {
+      0%, 100% { transform: scaleY(1) translateX(0px); }
+      25% { transform: scaleY(1.22) translateX(-4px); }
+      50% { transform: scaleY(0.74) translateX(5px); }
+      75% { transform: scaleY(1.15) translateX(-2px); }
+    }
+    @keyframes ke_gltsignalwave_spikeB {
+      0%, 100% { transform: translate(5px, -3px) scaleY(1.05); opacity: 0.85; }
+      50% { transform: translate(-6px, 4px) scaleY(0.82); opacity: 0.45; }
+    }
+    @keyframes ke_gltsignalwave_scan {
+      0% { stroke-dashoffset: 280; }
+      100% { stroke-dashoffset: -280; }
+    }
+  </style>
+  <!-- Subtle oscilloscope baseline -->
+  <line x1="16" y1="120" x2="224" y2="120" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 6" />
+  <g filter="url(#ke_gltsignalwave_sigGlow)">
+    <!-- Magenta chromatic ghost trace -->
+    <polyline
+      class="ke_gltsignalwave_waveB ke_gltsignalwave_screen"
+      points="16,120 44,120 56,82 70,156 84,120 100,120 112,48 126,188 140,94 154,142 168,120 186,74 198,144 208,120 224,120"
+      fill="none"
+      stroke="#FF2D87"
+      stroke-width="6"
+      stroke-linecap="square"
+      stroke-linejoin="miter"
+    />
+    <!-- Primary accent interference trace -->
+    <polyline
+      class="ke_gltsignalwave_waveA"
+      points="16,120 44,120 56,82 70,156 84,120 100,120 112,48 126,188 140,94 154,142 168,120 186,74 198,144 208,120 224,120"
+      fill="none"
+      stroke="#00E5FF"
+      stroke-width="7.5"
+      stroke-linecap="square"
+      stroke-linejoin="miter"
+    />
+    <!-- Razor white electric sweep -->
+    <polyline
+      class="ke_gltsignalwave_waveA ke_gltsignalwave_draw ke_gltsignalwave_screen"
+      points="16,120 44,120 56,82 70,156 84,120 100,120 112,48 126,188 140,94 154,142 168,120 186,74 198,144 208,120 224,120"
+      fill="none"
+      stroke="#FFFFFF"
+      stroke-width="3"
+      stroke-linecap="square"
+      stroke-linejoin="miter"
+    />
+  </g>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ke_natautumnleaves_leafA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="50%" stop-color="#FF6B00" />
+      <stop offset="100%" stop-color="#B91C1C" />
+    </linearGradient>
+    <linearGradient id="ke_natautumnleaves_leafB" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A" />
+      <stop offset="60%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#702F00" />
+    </linearGradient>
+    <filter id="ke_natautumnleaves_warmGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.2" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_natautumnleaves_l1 { animation: ke_natautumnleaves_tumbleA 3.00s ease-in-out infinite; }
+    .ke_natautumnleaves_l2 { animation: ke_natautumnleaves_tumbleB 3.40s ease-in-out 0.65s infinite; }
+    .ke_natautumnleaves_l3 { animation: ke_natautumnleaves_tumbleA 2.70s ease-in-out 1.30s infinite; }
+    @keyframes ke_natautumnleaves_tumbleA {
+      0% { transform: translate(-16px, -26px) rotate(-18deg); opacity: 0; }
+      18% { opacity: 1; }
+      50% { transform: translate(18px, 12px) rotate(48deg); opacity: 1; }
+      84% { opacity: 1; }
+      100% { transform: translate(-6px, 46px) rotate(115deg); opacity: 0; }
+    }
+    @keyframes ke_natautumnleaves_tumbleB {
+      0% { transform: translate(16px, -28px) rotate(16deg); opacity: 0; }
+      20% { opacity: 1; }
+      52% { transform: translate(-18px, 14px) rotate(-54deg); opacity: 1; }
+      84% { opacity: 1; }
+      100% { transform: translate(12px, 48px) rotate(-122deg); opacity: 0; }
+    }
+  </style>
+  <g filter="url(#ke_natautumnleaves_warmGlow)">
+    <g class="ke_natautumnleaves_l1" style="transform-origin: 96px 86px;">
+      <g transform="translate(96 86) scale(1.18)">
+        <path d="M0 -28 L7 -12 L24 -14 L13 0 L22 14 L5 10 L0 26 L-5 10 L-22 14 L-13 0 L-24 -14 L-7 -12 Z" fill="url(#ke_natautumnleaves_leafA)" stroke="#FFFBEB" stroke-width="1.6" stroke-linejoin="round" />
+        <line x1="0" y1="-16" x2="0" y2="30" stroke="#7C2D12" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+    </g>
+    <g class="ke_natautumnleaves_l2" style="transform-origin: 158px 118px;">
+      <g transform="translate(158 118) scale(0.95)">
+        <path d="M0 -28 L7 -12 L24 -14 L13 0 L22 14 L5 10 L0 26 L-5 10 L-22 14 L-13 0 L-24 -14 L-7 -12 Z" fill="url(#ke_natautumnleaves_leafB)" stroke="#FFFBEB" stroke-width="1.6" stroke-linejoin="round" />
+        <line x1="0" y1="-16" x2="0" y2="30" stroke="#92400E" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+    </g>
+    <g class="ke_natautumnleaves_l3" style="transform-origin: 92px 162px;">
+      <g transform="translate(92 162) scale(0.82)">
+        <path d="M0 -28 L7 -12 L24 -14 L13 0 L22 14 L5 10 L0 26 L-5 10 L-22 14 L-13 0 L-24 -14 L-7 -12 Z" fill="url(#ke_natautumnleaves_leafA)" stroke="#FFFBEB" stroke-width="1.6" stroke-linejoin="round" />
+        <line x1="0" y1="-16" x2="0" y2="30" stroke="#7C2D12" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+    </g>
+  </g>
+</svg>

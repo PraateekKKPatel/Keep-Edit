@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <radialGradient id="ke_lgtstarglint_bloom" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="30%" stop-color="#F3F1F1" stop-opacity="0.78" />
+      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+    <filter id="ke_lgtstarglint_glintFx" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6.5" result="wide" />
+      <feGaussianBlur stdDeviation="1.8" result="tight" />
+      <feMerge>
+        <feMergeNode in="wide" />
+        <feMergeNode in="tight" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_lgtstarglint_screen { mix-blend-mode: screen; }
+    .ke_lgtstarglint_mainStar {
+      transform-origin: 120px 120px;
+      animation: ke_lgtstarglint_twinkle 1.80s ease-in-out infinite;
+    }
+    .ke_lgtstarglint_diagStar {
+      transform-origin: 120px 120px;
+      animation: ke_lgtstarglint_twinkleDiag 1.80s ease-in-out infinite;
+    }
+    .ke_lgtstarglint_miniA {
+      transform-origin: 176px 72px;
+      animation: ke_lgtstarglint_miniPop 1.40s ease-in-out 0.35s infinite;
+    }
+    .ke_lgtstarglint_miniB {
+      transform-origin: 64px 168px;
+      animation: ke_lgtstarglint_miniPop 1.60s ease-in-out 0.75s infinite;
+    }
+    @keyframes ke_lgtstarglint_twinkle {
+      0%, 100% { transform: scale(0.76) rotate(0deg); opacity: 0.78; }
+      50% { transform: scale(1.12) rotate(12deg); opacity: 1; }
+    }
+    @keyframes ke_lgtstarglint_twinkleDiag {
+      0%, 100% { transform: scale(0.58) rotate(45deg); opacity: 0.45; }
+      50% { transform: scale(0.95) rotate(28deg); opacity: 0.92; }
+    }
+    @keyframes ke_lgtstarglint_miniPop {
+      0%, 100% { transform: scale(0.4); opacity: 0.3; }
+      50% { transform: scale(1.15); opacity: 1; }
+    }
+  </style>
+  <circle class="ke_lgtstarglint_mainStar ke_lgtstarglint_screen" cx="120" cy="120" r="82" fill="url(#ke_lgtstarglint_bloom)" />
+  <g filter="url(#ke_lgtstarglint_glintFx)" class="ke_lgtstarglint_screen">
+    <!-- Secondary 45-degree diffraction cross -->
+    <path
+      class="ke_lgtstarglint_diagStar"
+      d="M120 46 Q124 114, 194 120 Q124 126, 120 194 Q116 126, 46 120 Q116 114, 120 46 Z"
+      fill="#F3F1F1"
+      opacity="0.8"
+    />
+    <!-- Razor-sharp 4-point primary diamond glint -->
+    <path
+      class="ke_lgtstarglint_mainStar"
+      d="M120 18 Q125 112, 222 120 Q125 128, 120 222 Q115 128, 18 120 Q115 112, 120 18 Z"
+      fill="#FFFFFF"
+    />
+    <circle class="ke_lgtstarglint_mainStar" cx="120" cy="120" r="14" fill="#FFFFFF" />
+    <!-- Satellite micro glints -->
+    <path
+      class="ke_lgtstarglint_miniA"
+      d="M176 52 Q178 70, 196 72 Q178 74, 176 92 Q174 74, 156 72 Q174 70, 176 52 Z"
+      fill="#FFFFFF"
+    />
+    <path
+      class="ke_lgtstarglint_miniB"
+      d="M64 152 Q66 166, 80 168 Q66 170, 64 184 Q62 170, 48 168 Q62 166, 64 152 Z"
+      fill="#F3F1F1"
+    />
+  </g>
+</svg>

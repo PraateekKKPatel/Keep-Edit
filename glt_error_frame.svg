@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <pattern id="ke_glterrorframe_crt" width="6" height="6" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="3" x2="6" y2="3" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5" />
+    </pattern>
+    <filter id="ke_glterrorframe_neon" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="wide" />
+      <feGaussianBlur stdDeviation="1.5" result="tight" />
+      <feMerge>
+        <feMergeNode in="wide" />
+        <feMergeNode in="tight" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_glterrorframe_screen { mix-blend-mode: screen; }
+    .ke_glterrorframe_win { animation: ke_glterrorframe_stutter 1.20s steps(4) infinite; }
+    .ke_glterrorframe_ghostC { animation: ke_glterrorframe_splitC 0.75s steps(3) infinite; }
+    .ke_glterrorframe_slice { animation: ke_glterrorframe_tear 0.90s steps(4) infinite; }
+    @keyframes ke_glterrorframe_stutter {
+      0%, 100% { transform: translate(0px, 0px); }
+      25% { transform: translate(-3px, 1px); }
+      50% { transform: translate(4px, -2px); }
+      75% { transform: translate(-2px, 0px); }
+    }
+    @keyframes ke_glterrorframe_splitC {
+      0%, 100% { transform: translate(4px, -2px); opacity: 0.78; }
+      50% { transform: translate(-7px, 2px); opacity: 0.95; }
+    }
+    @keyframes ke_glterrorframe_tear {
+      0%, 100% { transform: translateX(0px); opacity: 0; }
+      30% { transform: translateX(-14px); opacity: 1; }
+      60% { transform: translateX(14px); opacity: 0.9; }
+      85% { transform: translateX(0px); opacity: 0; }
+    }
+  </style>
+  <g class="ke_glterrorframe_win" filter="url(#ke_glterrorframe_neon)">
+    <!-- Chromatic cyan ghost frame -->
+    <rect class="ke_glterrorframe_ghostC ke_glterrorframe_screen" x="28" y="54" width="184" height="132" rx="8" fill="none" stroke="#00E5FF" stroke-width="3.5" />
+    <!-- Primary cyber window shell -->
+    <rect x="28" y="54" width="184" height="132" rx="8" fill="#120918" fill-opacity="0.82" stroke="#FF2D55" stroke-width="4" />
+    <rect x="28" y="54" width="184" height="132" rx="8" fill="url(#ke_glterrorframe_crt)" />
+    <!-- Window title bar -->
+    <path d="M28 62 Q28 54 36 54 H204 Q212 54 212 62 V80 H28 Z" fill="#FF2D55" fill-opacity="0.9" />
+    <circle cx="44" cy="67" r="4" fill="#FFFFFF" />
+    <circle cx="58" cy="67" r="4" fill="#FFFFFF" opacity="0.6" />
+    <text x="74" y="72" font-family="'Courier New', monospace" font-weight="700" font-size="13" fill="#FFFFFF" letter-spacing="1.5">SYS_ERR_0X9</text>
+    <!-- Corrupted ERROR text -->
+    <text class="ke_glterrorframe_ghostC ke_glterrorframe_screen" x="122" y="138" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="38" letter-spacing="3" fill="#00E5FF">ERROR!</text>
+    <text x="120" y="138" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="38" letter-spacing="3" fill="#FFFFFF">ERROR!</text>
+    <!-- Footer progress bar corruption -->
+    <rect x="46" y="156" width="148" height="10" rx="2" fill="none" stroke="#FFBCC9" stroke-width="2" />
+    <rect x="50" y="159" width="92" height="4" fill="#FF2D55" />
+    <rect x="148" y="159" width="22" height="4" fill="#00E5FF" />
+    <!-- Horizontal tear bar -->
+    <rect class="ke_glterrorframe_slice ke_glterrorframe_screen" x="18" y="114" width="204" height="10" fill="#FFBCC9" opacity="0.85" />
+  </g>
+</svg>

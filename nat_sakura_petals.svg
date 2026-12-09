@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ke_natsakurapetals_petalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0F7" />
+      <stop offset="48%" stop-color="#FFE5F1" />
+      <stop offset="100%" stop-color="#FF7EB6" />
+    </linearGradient>
+    <filter id="ke_natsakurapetals_softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_natsakurapetals_p1 { animation: ke_natsakurapetals_driftA 2.80s ease-in-out infinite; }
+    .ke_natsakurapetals_p2 { animation: ke_natsakurapetals_driftB 3.20s ease-in-out 0.60s infinite; }
+    .ke_natsakurapetals_p3 { animation: ke_natsakurapetals_driftA 2.50s ease-in-out 1.20s infinite; }
+    .ke_natsakurapetals_p4 { animation: ke_natsakurapetals_driftB 3.00s ease-in-out 1.80s infinite; }
+    @keyframes ke_natsakurapetals_driftA {
+      0% { transform: translate(-24px, -28px) rotate(0deg) scale(0.85); opacity: 0; }
+      18% { opacity: 1; }
+      82% { opacity: 1; }
+      100% { transform: translate(38px, 46px) rotate(135deg) scale(0.95); opacity: 0; }
+    }
+    @keyframes ke_natsakurapetals_driftB {
+      0% { transform: translate(-18px, -32px) rotate(-20deg) scale(0.9); opacity: 0; }
+      20% { opacity: 1; }
+      80% { opacity: 0.95; }
+      100% { transform: translate(44px, 50px) rotate(-145deg) scale(0.8); opacity: 0; }
+    }
+  </style>
+  <g filter="url(#ke_natsakurapetals_softGlow)">
+    <!-- Petal 1 (Large hero notched sakura petal) -->
+    <g class="ke_natsakurapetals_p1" style="transform-origin: 96px 86px;">
+      <path d="M96 58 C 114 66, 120 92, 96 116 C 72 92, 78 66, 90 62 L 96 72 L 102 62 Z" fill="url(#ke_natsakurapetals_petalGrad)" stroke="#FFFFFF" stroke-width="1.5" />
+    </g>
+    <!-- Petal 2 -->
+    <g class="ke_natsakurapetals_p2" style="transform-origin: 154px 72px;">
+      <path d="M154 50 C 168 58, 174 78, 154 96 C 134 78, 140 58, 149 54 L 154 62 L 159 54 Z" fill="url(#ke_natsakurapetals_petalGrad)" stroke="#FFFFFF" stroke-width="1.4" />
+    </g>
+    <!-- Petal 3 -->
+    <g class="ke_natsakurapetals_p3" style="transform-origin: 68px 146px;">
+      <path d="M68 124 C 82 132, 86 152, 68 170 C 50 152, 54 132, 63 128 L 68 136 L 73 128 Z" fill="url(#ke_natsakurapetals_petalGrad)" stroke="#FFFFFF" stroke-width="1.3" />
+    </g>
+    <!-- Petal 4 -->
+    <g class="ke_natsakurapetals_p4" style="transform-origin: 146px 144px;">
+      <path d="M146 118 C 164 126, 170 152, 146 176 C 122 152, 128 126, 140 122 L 146 132 L 152 122 Z" fill="url(#ke_natsakurapetals_petalGrad)" stroke="#FFFFFF" stroke-width="1.5" />
+    </g>
+    <!-- Soft glowing blossom pollen sparkles -->
+    <circle class="ke_natsakurapetals_p2" cx="116" cy="120" r="3.2" fill="#FFF0F7" />
+    <circle class="ke_natsakurapetals_p3" cx="174" cy="112" r="2.6" fill="#FFFFFF" />
+  </g>
+</svg>

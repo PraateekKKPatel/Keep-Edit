@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ke_lgtsunrays_rayGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="0.96" />
+      <stop offset="32%" stop-color="#FDE047" stop-opacity="0.62" />
+      <stop offset="72%" stop-color="#F59E0B" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="ke_lgtsunrays_sunSource" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98" />
+      <stop offset="28%" stop-color="#FEF08A" stop-opacity="0.72" />
+      <stop offset="65%" stop-color="#F59E0B" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+    <filter id="ke_lgtsunrays_raySoft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="5" />
+    </filter>
+  </defs>
+  <style>
+    .ke_lgtsunrays_screen { mix-blend-mode: screen; }
+    .ke_lgtsunrays_r1 { transform-origin: 64px 58px; animation: ke_lgtsunrays_shimmer1 2.80s ease-in-out infinite; }
+    .ke_lgtsunrays_r2 { transform-origin: 64px 58px; animation: ke_lgtsunrays_shimmer2 3.20s ease-in-out infinite; }
+    .ke_lgtsunrays_r3 { transform-origin: 64px 58px; animation: ke_lgtsunrays_shimmer1 2.40s ease-in-out 0.70s infinite; }
+    @keyframes ke_lgtsunrays_shimmer1 {
+      0%, 100% { opacity: 0.65; transform: rotate(-2deg) scale(0.97); }
+      50% { opacity: 1; transform: rotate(2.5deg) scale(1.03); }
+    }
+    @keyframes ke_lgtsunrays_shimmer2 {
+      0%, 100% { opacity: 0.92; transform: rotate(2deg) scale(1.02); }
+      50% { opacity: 0.54; transform: rotate(-2deg) scale(0.96); }
+    }
+  </style>
+  <g class="ke_lgtsunrays_screen">
+    <!-- Warm sun flare origin well inside safe zone (zero edge clipping) -->
+    <circle cx="64" cy="58" r="56" fill="url(#ke_lgtsunrays_sunSource)" />
+    <circle cx="64" cy="58" r="14" fill="#FFFFFF" opacity="0.92" />
+    <!-- Diagonal volumetric sunbeam cones -->
+    <g filter="url(#ke_lgtsunrays_raySoft)">
+      <polygon class="ke_lgtsunrays_r1" points="56,48 78,44 212,134 176,174" fill="url(#ke_lgtsunrays_rayGrad)" />
+      <polygon class="ke_lgtsunrays_r2" points="50,62 72,52 198,208 138,214" fill="url(#ke_lgtsunrays_rayGrad)" />
+      <polygon class="ke_lgtsunrays_r3" points="52,70 66,64 122,216 78,212" fill="url(#ke_lgtsunrays_rayGrad)" />
+      <polygon class="ke_lgtsunrays_r2" points="70,46 86,44 218,86 206,118" fill="url(#ke_lgtsunrays_rayGrad)" opacity="0.72" />
+    </g>
+    <!-- Floating warm dust motes inside beam -->
+    <circle class="ke_lgtsunrays_r1" cx="112" cy="104" r="3.5" fill="#FFFBEB" />
+    <circle class="ke_lgtsunrays_r2" cx="154" cy="144" r="2.8" fill="#FEF08A" />
+    <circle class="ke_lgtsunrays_r3" cx="128" cy="172" r="3.2" fill="#FFFFFF" />
+  </g>
+</svg>

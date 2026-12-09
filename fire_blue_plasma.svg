@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <radialGradient id="ke_fireblueplasma_bgGlow" cx="50%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="35%" stop-color="#00E5FF" stop-opacity="0.65" />
+      <stop offset="72%" stop-color="#1D4ED8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ke_fireblueplasma_plasmaOuter" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#1D4ED8" />
+      <stop offset="42%" stop-color="#00E5FF" />
+      <stop offset="82%" stop-color="#A5F3FC" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+    <radialGradient id="ke_fireblueplasma_plasmaCore" cx="50%" cy="74%" r="52%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#CFFAFE" />
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0" />
+    </radialGradient>
+    <filter id="ke_fireblueplasma_plasmaFx" x="-40%" y="-40%" width="180%" height="180%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04 0.08" numOctaves="2" seed="21" result="n" />
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G" result="d" />
+      <feGaussianBlur in="d" stdDeviation="8" result="wide" />
+      <feGaussianBlur in="d" stdDeviation="2.2" result="tight" />
+      <feMerge>
+        <feMergeNode in="wide" />
+        <feMergeNode in="tight" />
+        <feMergeNode in="d" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_fireblueplasma_screen { mix-blend-mode: screen; }
+    .ke_fireblueplasma_jet {
+      transform-origin: 120px 200px;
+      animation: ke_fireblueplasma_roar 0.92s ease-in-out infinite;
+    }
+    .ke_fireblueplasma_hotCore {
+      transform-origin: 120px 194px;
+      animation: ke_fireblueplasma_corePulse 0.62s ease-in-out infinite;
+    }
+    .ke_fireblueplasma_ring {
+      transform-origin: 120px 194px;
+      animation: ke_fireblueplasma_baseRing 0.92s ease-out infinite;
+    }
+    @keyframes ke_fireblueplasma_roar {
+      0%, 100% { transform: scaleX(1) scaleY(1); }
+      25% { transform: scaleX(0.93) scaleY(1.1); }
+      50% { transform: scaleX(1.06) scaleY(0.95); }
+      75% { transform: scaleX(0.96) scaleY(1.07); }
+    }
+    @keyframes ke_fireblueplasma_corePulse {
+      0%, 100% { transform: scale(0.95, 0.96); opacity: 0.95; }
+      50% { transform: scale(1.1, 1.14); opacity: 1; }
+    }
+    @keyframes ke_fireblueplasma_baseRing {
+      0% { transform: scale(0.75); opacity: 0.9; }
+      100% { transform: scale(1.45); opacity: 0; }
+    }
+  </style>
+  <circle class="ke_fireblueplasma_screen" cx="120" cy="146" r="94" fill="url(#ke_fireblueplasma_bgGlow)" />
+  <!-- Hot plasma ignition base ring -->
+  <ellipse class="ke_fireblueplasma_ring ke_fireblueplasma_screen" cx="120" cy="194" rx="46" ry="12" fill="none" stroke="#8FF4FF" stroke-width="3" />
+  <g filter="url(#ke_fireblueplasma_plasmaFx)">
+    <!-- Razor plasma burst flames -->
+    <path
+      class="ke_fireblueplasma_jet"
+      d="M120 202 C 80 202, 58 176, 66 138 C 72 110, 88 94, 84 62 C 98 82, 102 96, 106 102 C 110 66, 114 38, 120 18 C 126 38, 130 66, 134 102 C 138 96, 144 80, 156 60 C 154 94, 170 112, 174 140 C 180 176, 158 202, 120 202 Z"
+      fill="url(#ke_fireblueplasma_plasmaOuter)"
+    />
+    <!-- Inner blue-white jet spear -->
+    <path
+      class="ke_fireblueplasma_hotCore ke_fireblueplasma_screen"
+      d="M120 196 C 96 196, 86 174, 94 144 C 101 118, 114 90, 120 56 C 126 90, 139 118, 146 144 C 154 174, 144 196, 120 196 Z"
+      fill="url(#ke_fireblueplasma_plasmaCore)"
+    />
+    <path
+      class="ke_fireblueplasma_hotCore ke_fireblueplasma_screen"
+      d="M120 192 C 108 192, 104 176, 108 156 C 112 138, 118 118, 120 100 C 122 118, 128 138, 132 156 C 136 176, 132 192, 120 192 Z"
+      fill="#FFFFFF"
+    />
+  </g>
+</svg>

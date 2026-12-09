@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ke_firejetstreak_tail" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0" />
+      <stop offset="30%" stop-color="#FF4500" stop-opacity="0.88" />
+      <stop offset="72%" stop-color="#FFB703" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+    <radialGradient id="ke_firejetstreak_head" cx="60%" cy="50%" r="54%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="38%" stop-color="#FFF5B8" />
+      <stop offset="76%" stop-color="#FF4500" />
+      <stop offset="100%" stop-color="#B91C1C" stop-opacity="0" />
+    </radialGradient>
+    <filter id="ke_firejetstreak_streakFx" x="-30%" y="-50%" width="160%" height="200%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.05 0.03" numOctaves="2" seed="31" result="n" />
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G" result="d" />
+      <feGaussianBlur in="d" stdDeviation="6.5" result="wide" />
+      <feGaussianBlur in="d" stdDeviation="2" result="tight" />
+      <feMerge>
+        <feMergeNode in="wide" />
+        <feMergeNode in="tight" />
+        <feMergeNode in="d" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_firejetstreak_screen { mix-blend-mode: screen; }
+    .ke_firejetstreak_meteor {
+      transform-origin: 140px 120px;
+      animation: ke_firejetstreak_zip 1.05s ease-in-out infinite;
+    }
+    .ke_firejetstreak_tailWave {
+      transform-origin: 184px 120px;
+      animation: ke_firejetstreak_flare 0.48s ease-in-out infinite;
+    }
+    .ke_firejetstreak_emberA { animation: ke_firejetstreak_trail 0.85s linear infinite; }
+    .ke_firejetstreak_emberB { animation: ke_firejetstreak_trail 1.05s linear 0.32s infinite; }
+    .ke_firejetstreak_emberC { animation: ke_firejetstreak_trail 0.75s linear 0.55s infinite; }
+    @keyframes ke_firejetstreak_zip {
+      0%, 100% { transform: translateX(-10px) scaleX(0.96); }
+      50% { transform: translateX(10px) scaleX(1.06); }
+    }
+    @keyframes ke_firejetstreak_flare {
+      0%, 100% { transform: scaleY(0.9); }
+      50% { transform: scaleY(1.15); }
+    }
+    @keyframes ke_firejetstreak_trail {
+      0% { transform: translateX(12px) scale(1); opacity: 0; }
+      20% { opacity: 1; }
+      100% { transform: translateX(-104px) scale(0.35); opacity: 0; }
+    }
+  </style>
+  <g filter="url(#ke_firejetstreak_streakFx)">
+    <g class="ke_firejetstreak_meteor">
+      <!-- Ambient glowing fireball aura -->
+      <ellipse class="ke_firejetstreak_screen" cx="154" cy="120" rx="68" ry="44" fill="url(#ke_firejetstreak_head)" opacity="0.55" />
+      <!-- Outer roaring plasma wake -->
+      <path
+        class="ke_firejetstreak_tailWave"
+        d="M22 120 C 64 94, 128 76, 174 88 C 198 95, 208 109, 208 120 C 208 131, 198 145, 174 152 C 128 164, 64 146, 22 120 Z"
+        fill="url(#ke_firejetstreak_tail)"
+      />
+      <!-- Razor inner core streak -->
+      <path
+        class="ke_firejetstreak_screen"
+        d="M46 120 C 94 106, 146 98, 182 106 C 198 110, 202 115, 202 120 C 202 125, 198 130, 182 134 C 146 142, 94 134, 46 120 Z"
+        fill="#FFF4B8"
+        opacity="0.94"
+      />
+      <!-- White-hot fireball head -->
+      <circle class="ke_firejetstreak_screen" cx="178" cy="120" r="32" fill="url(#ke_firejetstreak_head)" />
+      <ellipse class="ke_firejetstreak_screen" cx="184" cy="120" rx="18" ry="13" fill="#FFFFFF" />
+    </g>
+    <!-- Continuous rushing speed sparks -->
+    <g class="ke_firejetstreak_screen">
+      <circle class="ke_firejetstreak_emberA" cx="152" cy="96" r="4" fill="#FFE169" />
+      <circle class="ke_firejetstreak_emberB" cx="144" cy="144" r="3.6" fill="#FF9F1C" />
+      <circle class="ke_firejetstreak_emberC" cx="164" cy="112" r="3.2" fill="#FFFFFF" />
+      <line class="ke_firejetstreak_emberA" x1="138" y1="108" x2="104" y2="108" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" />
+      <line class="ke_firejetstreak_emberB" x1="132" y1="134" x2="96" y2="134" stroke="#FFE169" stroke-width="2.4" stroke-linecap="round" />
+    </g>
+  </g>
+</svg>

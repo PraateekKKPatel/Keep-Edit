@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <radialGradient id="ke_lgtneonhalo_aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.62" />
+      <stop offset="48%" stop-color="#FDE047" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ke_lgtneonhalo_ring" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="35%" stop-color="#FFFFFF" />
+      <stop offset="65%" stop-color="#FFF8D4" />
+      <stop offset="100%" stop-color="#FDE047" />
+    </linearGradient>
+    <filter id="ke_lgtneonhalo_haloBloom" x="-35%" y="-65%" width="170%" height="230%">
+      <feGaussianBlur stdDeviation="9" result="wide" />
+      <feGaussianBlur stdDeviation="2.6" result="tight" />
+      <feMerge>
+        <feMergeNode in="wide" />
+        <feMergeNode in="tight" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_lgtneonhalo_screen { mix-blend-mode: screen; }
+    .ke_lgtneonhalo_float { animation: ke_lgtneonhalo_levitate 2.40s ease-in-out infinite; }
+    .ke_lgtneonhalo_mote1 { animation: ke_lgtneonhalo_moteUp 2.00s ease-out infinite; }
+    .ke_lgtneonhalo_mote2 { animation: ke_lgtneonhalo_moteUp 2.30s ease-out 0.70s infinite; }
+    .ke_lgtneonhalo_mote3 { animation: ke_lgtneonhalo_moteUp 1.80s ease-out 1.20s infinite; }
+    @keyframes ke_lgtneonhalo_levitate {
+      0%, 100% { transform: translateY(6px) rotate(-2deg); }
+      50% { transform: translateY(-10px) rotate(2deg); }
+    }
+    @keyframes ke_lgtneonhalo_moteUp {
+      0% { transform: translateY(12px) scale(0.5); opacity: 0; }
+      30% { opacity: 1; }
+      100% { transform: translateY(-48px) scale(0.2); opacity: 0; }
+    }
+  </style>
+  <g class="ke_lgtneonhalo_float">
+    <!-- Soft ambient celestial halo glow -->
+    <ellipse class="ke_lgtneonhalo_screen" cx="120" cy="122" rx="98" ry="52" fill="url(#ke_lgtneonhalo_aura)" />
+    <g filter="url(#ke_lgtneonhalo_haloBloom)">
+      <!-- Outer luminous ring -->
+      <ellipse cx="120" cy="122" rx="82" ry="26" fill="none" stroke="url(#ke_lgtneonhalo_ring)" stroke-width="11" />
+      <!-- White-hot inner core filament -->
+      <ellipse class="ke_lgtneonhalo_screen" cx="120" cy="122" rx="82" ry="26" fill="none" stroke="#FFFFFF" stroke-width="4.5" />
+    </g>
+    <!-- Floating angelic sparkles -->
+    <g class="ke_lgtneonhalo_screen">
+      <circle class="ke_lgtneonhalo_mote1" cx="76" cy="108" r="3.4" fill="#FFFFFF" />
+      <circle class="ke_lgtneonhalo_mote2" cx="158" cy="112" r="3" fill="#FFF8D4" />
+      <circle class="ke_lgtneonhalo_mote3" cx="122" cy="96" r="2.8" fill="#FFFFFF" />
+    </g>
+  </g>
+</svg>

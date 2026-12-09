@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ke_natcloudlightning_cloudGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#64748B" />
+      <stop offset="52%" stop-color="#334155" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <radialGradient id="ke_natcloudlightning_stormFlash" cx="50%" cy="62%" r="52%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#FACC15" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0" />
+    </radialGradient>
+    <filter id="ke_natcloudlightning_boltGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6.5" result="wide" />
+      <feGaussianBlur stdDeviation="2" result="tight" />
+      <feMerge>
+        <feMergeNode in="wide" />
+        <feMergeNode in="tight" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_natcloudlightning_screen { mix-blend-mode: screen; }
+    .ke_natcloudlightning_cloud { animation: ke_natcloudlightning_drift 3.20s ease-in-out infinite; }
+    .ke_natcloudlightning_flash { animation: ke_natcloudlightning_strike 2.10s ease-out infinite; }
+    @keyframes ke_natcloudlightning_drift {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes ke_natcloudlightning_strike {
+      0%, 14%, 32%, 100% { opacity: 0.16; }
+      18% { opacity: 1; }
+      24% { opacity: 0.35; }
+      28% { opacity: 1; }
+    }
+  </style>
+  <g class="ke_natcloudlightning_cloud">
+    <!-- Internal storm illumination halo -->
+    <circle class="ke_natcloudlightning_flash ke_natcloudlightning_screen" cx="122" cy="134" r="82" fill="url(#ke_natcloudlightning_stormFlash)" />
+    <!-- Flashing lightning bolt below cloud -->
+    <g class="ke_natcloudlightning_flash" filter="url(#ke_natcloudlightning_boltGlow)">
+      <polygon
+        points="126,118 104,158 122,158 108,208 146,148 126,148 142,118"
+        fill="#FACC15"
+        stroke="#FFFFFF"
+        stroke-width="2.5"
+        stroke-linejoin="round"
+      />
+    </g>
+    <!-- Moody multi-puff storm cloud -->
+    <path
+      d="M66 134 H178 C 198 134, 212 120, 212 102 C 212 85, 198 72, 180 72 C 176 50, 156 36, 132 36 C 110 36, 92 48, 86 68 C 82 66, 78 66, 72 66 C 50 66, 34 82, 34 102 C 34 120, 48 134, 66 134 Z"
+      fill="url(#ke_natcloudlightning_cloudGrad)"
+      stroke="#94A3B8"
+      stroke-width="3"
+      stroke-linejoin="round"
+    />
+    <!-- Subtle inner under-lit glow along cloud rim -->
+    <path
+      class="ke_natcloudlightning_flash ke_natcloudlightning_screen"
+      d="M68 130 H176 C 192 130, 204 120, 206 106 C 180 120, 86 122, 42 110 C 46 122, 56 130, 68 130 Z"
+      fill="#FFEC9F"
+    />
+  </g>
+</svg>

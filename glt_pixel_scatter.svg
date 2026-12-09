@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <filter id="ke_gltpixelscatter_pxGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4.5" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_gltpixelscatter_screen { mix-blend-mode: screen; }
+    .ke_gltpixelscatter_g1 { animation: ke_gltpixelscatter_jump1 1.00s steps(3) infinite; }
+    .ke_gltpixelscatter_g2 { animation: ke_gltpixelscatter_jump2 0.85s steps(3) infinite; }
+    .ke_gltpixelscatter_g3 { animation: ke_gltpixelscatter_jump3 1.15s steps(4) infinite; }
+    @keyframes ke_gltpixelscatter_jump1 {
+      0%, 100% { transform: translate(0px, 0px); opacity: 1; }
+      33% { transform: translate(18px, -14px); opacity: 0.9; }
+      66% { transform: translate(-14px, 12px); opacity: 0.7; }
+    }
+    @keyframes ke_gltpixelscatter_jump2 {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.95; }
+      33% { transform: translate(-20px, 10px); opacity: 0.6; }
+      66% { transform: translate(16px, -18px); opacity: 1; }
+    }
+    @keyframes ke_gltpixelscatter_jump3 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.9; }
+      50% { transform: translate(10px, 16px) scale(1.08); opacity: 0.45; }
+    }
+  </style>
+  <g filter="url(#ke_gltpixelscatter_pxGlow)">
+    <!-- Cluster 1: Primary neon pixel fragments -->
+    <g class="ke_gltpixelscatter_g1 ke_gltpixelscatter_screen">
+      <rect x="84" y="84" width="24" height="24" fill="#00FF9D" />
+      <rect x="114" y="72" width="18" height="18" fill="#00FF9D" />
+      <rect x="138" y="96" width="26" height="14" fill="#8FFFD4" />
+      <rect x="52" y="114" width="16" height="16" fill="#00FF9D" />
+      <rect x="166" y="64" width="12" height="12" fill="#8FFFD4" />
+      <rect x="128" y="156" width="22" height="14" fill="#00FF9D" />
+    </g>
+    <!-- Cluster 2: Hot magenta / chromatic scatter blocks -->
+    <g class="ke_gltpixelscatter_g2 ke_gltpixelscatter_screen">
+      <rect x="96" y="114" width="32" height="20" fill="#FF2D87" />
+      <rect x="64" y="64" width="16" height="10" fill="#FF2D87" />
+      <rect x="156" y="128" width="20" height="20" fill="#FF2D87" />
+      <rect x="74" y="150" width="28" height="12" fill="#00E5FF" />
+      <rect x="44" y="88" width="14" height="14" fill="#00E5FF" />
+    </g>
+    <!-- Cluster 3: White-hot digital shards -->
+    <g class="ke_gltpixelscatter_g3 ke_gltpixelscatter_screen">
+      <rect x="108" y="100" width="16" height="16" fill="#FFFFFF" />
+      <rect x="148" y="80" width="10" height="10" fill="#FFFFFF" />
+      <rect x="86" y="138" width="12" height="12" fill="#FFFFFF" />
+      <rect x="176" y="106" width="14" height="8" fill="#FFFFFF" />
+      <rect x="58" y="136" width="10" height="10" fill="#FFFFFF" />
+      <rect x="112" y="168" width="10" height="10" fill="#8FFFD4" />
+    </g>
+  </g>
+</svg>
