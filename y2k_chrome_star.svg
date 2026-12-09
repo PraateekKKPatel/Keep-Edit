@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ke_y2kchromestar_ch" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="30%" stop-color="#94A3B8" />
+      <stop offset="50%" stop-color="#FFFFFF" />
+      <stop offset="72%" stop-color="#00E5FF" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+    <filter id="ke_y2kchromestar_gl" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_y2kchromestar_st { transform-origin: 120px 120px; animation: ke_y2kchromestar_rot 2.60s ease-in-out infinite; }
+    @keyframes ke_y2kchromestar_rot { 0%, 100% { transform: rotate(-12deg) scale(0.94); } 50% { transform: rotate(18deg) scale(1.08); } }
+  </style>
+  <g class="ke_y2kchromestar_st" filter="url(#ke_y2kchromestar_gl)">
+    <path d="M120 20 Q130 108 220 120 Q130 132 120 220 Q110 132 20 120 Q110 108 120 20 Z" fill="url(#ke_y2kchromestar_ch)" stroke="#FFFFFF" stroke-width="5" />
+    <ellipse cx="120" cy="120" rx="84" ry="26" transform="rotate(-24 120 120)" fill="none" stroke="#8FF4FF" stroke-width="5" />
+  </g>
+</svg>

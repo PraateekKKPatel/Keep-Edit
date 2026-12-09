@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_memeideabulb_gl" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="5" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs>
+  <style>.ke_memeideabulb_r { transform-origin: 120px 104px; animation: ke_memeideabulb_p 1.40s ease-in-out infinite; } @keyframes ke_memeideabulb_p { 0%, 100% { transform: scale(0.9); opacity: 0.55; } 50% { transform: scale(1.1); opacity: 1; } }</style>
+  <g filter="url(#ke_memeideabulb_gl)">
+    <g class="ke_memeideabulb_r" stroke="#FFEC9F" stroke-width="7" stroke-linecap="round">
+      <line x1="120" y1="20" x2="120" y2="38" /><line x1="52" y1="54" x2="66" y2="68" /><line x1="188" y1="54" x2="174" y2="68" />
+      <line x1="36" y1="112" x2="54" y2="112" /><line x1="186" y1="112" x2="204" y2="112" />
+    </g>
+    <path d="M120 52 C88 52, 68 76, 68 104 C68 124, 82 138, 92 152 V166 H148 V152 C158 138, 172 124, 172 104 C172 76, 152 52, 120 52 Z" fill="#FACC15" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round" />
+    <rect x="94" y="168" width="52" height="24" rx="8" fill="#64748B" stroke="#FFFFFF" stroke-width="5" />
+  </g>
+</svg>

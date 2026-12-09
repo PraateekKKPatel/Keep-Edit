@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_uisubscribebellpro_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#000" flood-opacity="0.4" /></filter></defs>
+  <style>
+    .ke_uisubscribebellpro_bl { transform-origin: 186px 112px; animation: ke_uisubscribebellpro_sw 1.40s ease-in-out infinite; }
+    @keyframes ke_uisubscribebellpro_sw { 0%, 100% { transform: rotate(0deg); } 25% { transform: rotate(16deg); } 50% { transform: rotate(-16deg); } 75% { transform: rotate(8deg); } }
+  </style>
+  <g filter="url(#ke_uisubscribebellpro_sh)">
+    <rect x="16" y="88" width="142" height="64" rx="32" fill="#FF2D55" stroke="#FFFFFF" stroke-width="5" />
+    <text x="87" y="128" text-anchor="middle" font-family="Arial Black, sans-serif" font-weight="900" font-size="18" fill="#FFFFFF">SUBSCRIBE</text>
+    <circle cx="192" cy="120" r="30" fill="#1E293B" stroke="#FFFFFF" stroke-width="5" />
+    <g class="ke_uisubscribebellpro_bl">
+      <path d="M192 104 C182 104 178 112 178 122 L174 132 H210 L206 122 C206 112 202 104 192 104 Z" fill="#FACC15" />
+      <circle cx="192" cy="136" r="4" fill="#FACC15" />
+    </g>
+  </g>
+</svg>

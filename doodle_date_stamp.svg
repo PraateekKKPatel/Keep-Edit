@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <filter id="ke_doodledatestamp_gl" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.5" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_doodledatestamp_f { animation: ke_doodledatestamp_flk 0.90s steps(3) infinite; }
+    @keyframes ke_doodledatestamp_flk { 0%, 100% { opacity: 1; } 50% { opacity: 0.72; } }
+  </style>
+  <g class="ke_doodledatestamp_f" filter="url(#ke_doodledatestamp_gl)">
+    <rect x="20" y="88" width="200" height="64" rx="10" fill="#0F172A" fill-opacity="0.78" stroke="#FF6B00" stroke-width="3.5" />
+    <text x="120" y="130" text-anchor="middle" font-family="'Courier New', monospace" font-weight="900" font-size="28" letter-spacing="2" fill="#FF6B00">'26 12 08</text>
+  </g>
+</svg>

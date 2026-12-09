@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_doodleredcircle_sh" x="-15%" y="-15%" width="130%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="2" flood-color="#000" flood-opacity="0.3" /></filter></defs>
+  <style>
+    .ke_doodleredcircle_c { stroke-dasharray: 560; stroke-dashoffset: 560; animation: ke_doodleredcircle_dr 1.80s ease-out infinite; }
+    .ke_doodleredcircle_j { transform-origin: 120px 120px; animation: ke_doodleredcircle_bl 0.45s steps(3) infinite; }
+    @keyframes ke_doodleredcircle_dr { 0% { stroke-dashoffset: 560; } 55%, 86% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 560; } }
+    @keyframes ke_doodleredcircle_bl { 0% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } 100% { transform: rotate(-1deg); } }
+  </style>
+  <g class="ke_doodleredcircle_j" filter="url(#ke_doodleredcircle_sh)">
+    <path class="ke_doodleredcircle_c" d="M116 42 C174 36, 210 78, 198 134 C186 190, 134 206, 82 194 C34 182, 26 124, 48 80 C70 38, 128 36, 166 58" fill="none" stroke="#FF2D55" stroke-width="11" stroke-linecap="round" />
+  </g>
+</svg>

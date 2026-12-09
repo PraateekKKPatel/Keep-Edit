@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <filter id="ke_hookpovglitch_sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="4" dy="6" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+  </defs>
+  <style>
+    .ke_hookpovglitch_r { animation: ke_hookpovglitch_gr 1.00s steps(3) infinite; }
+    .ke_hookpovglitch_c { animation: ke_hookpovglitch_gc 1.00s steps(3) infinite; }
+    @keyframes ke_hookpovglitch_gr { 0%, 100% { transform: translate(-4px, 0); } 50% { transform: translate(5px, -2px); } }
+    @keyframes ke_hookpovglitch_gc { 0%, 100% { transform: translate(4px, 0); } 50% { transform: translate(-5px, 2px); } }
+  </style>
+  <g filter="url(#ke_hookpovglitch_sh)">
+    <rect x="24" y="76" width="192" height="88" rx="18" fill="#0F172A" stroke="#FFFFFF" stroke-width="8" />
+    <text class="ke_hookpovglitch_r" x="120" y="138" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="900" font-size="60" fill="#FF2D55" opacity="0.8">POV:</text>
+    <text class="ke_hookpovglitch_c" x="120" y="138" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="900" font-size="60" fill="#00E5FF" opacity="0.85">POV:</text>
+    <text x="120" y="138" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="900" font-size="60" fill="#FFFFFF">POV:</text>
+  </g>
+</svg>

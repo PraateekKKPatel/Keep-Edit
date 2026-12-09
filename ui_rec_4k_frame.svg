@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_uirec4kframe_gl" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="3" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs>
+  <style>.ke_uirec4kframe_d { animation: ke_uirec4kframe_bl 1.10s steps(2) infinite; } @keyframes ke_uirec4kframe_bl { 0%, 100% { opacity: 1; } 50% { opacity: 0.15; } }</style>
+  <g stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M22 68 V34 H56" /><path d="M218 68 V34 H184" /><path d="M22 172 V206 H56" /><path d="M218 172 V206 H184" />
+  </g>
+  <circle class="ke_uirec4kframe_d" cx="56" cy="64" r="9" fill="#FF2D55" filter="url(#ke_uirec4kframe_gl)" />
+  <text x="98" y="72" font-family="'Courier New', monospace" font-weight="900" font-size="22" fill="#FFFFFF">REC</text>
+  <rect x="64" y="156" width="112" height="32" rx="6" fill="#0F172A" stroke="#FFFFFF" stroke-width="3" />
+  <text x="120" y="178" text-anchor="middle" font-family="'Courier New', monospace" font-weight="900" font-size="16" fill="#FACC15">4K · 60FPS</text>
+</svg>

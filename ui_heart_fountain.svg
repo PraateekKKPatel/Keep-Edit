@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_uiheartfountain_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="2" flood-color="#000" flood-opacity="0.35" /></filter></defs>
+  <style>
+    .ke_uiheartfountain_h1 { animation: ke_uiheartfountain_up 1.80s ease-out infinite; }
+    .ke_uiheartfountain_h2 { animation: ke_uiheartfountain_up 1.80s ease-out 0.60s infinite; }
+    .ke_uiheartfountain_h3 { animation: ke_uiheartfountain_up 1.80s ease-out 1.20s infinite; }
+    @keyframes ke_uiheartfountain_up { 0% { transform: translate(0, 48px) scale(0.5); opacity: 0; } 25% { opacity: 1; } 100% { transform: translate(14px, -74px) scale(1.1); opacity: 0; } }
+  </style>
+  <g filter="url(#ke_uiheartfountain_sh)">
+    <g transform="translate(120 144)"><path class="ke_uiheartfountain_h1" d="M0 12 C0 12 -14 2 -14 -6 C-14 -12 -9 -16 -4 -16 C-1 -16 0 -13 0 -13 C0 -13 1 -16 4 -16 C9 -16 14 -12 14 -6 C14 2 0 12 0 12 Z" fill="#FF2D87" stroke="#FFFFFF" stroke-width="2.5" /></g>
+    <g transform="translate(96 156)"><path class="ke_uiheartfountain_h2" d="M0 12 C0 12 -14 2 -14 -6 C-14 -12 -9 -16 -4 -16 C-1 -16 0 -13 0 -13 C0 -13 1 -16 4 -16 C9 -16 14 -12 14 -6 C14 2 0 12 0 12 Z" fill="#A855F7" stroke="#FFFFFF" stroke-width="2.5" /></g>
+    <g transform="translate(142 152)"><path class="ke_uiheartfountain_h3" d="M0 12 C0 12 -14 2 -14 -6 C-14 -12 -9 -16 -4 -16 C-1 -16 0 -13 0 -13 C0 -13 1 -16 4 -16 C9 -16 14 -12 14 -6 C14 2 0 12 0 12 Z" fill="#FFBCD9" stroke="#FFFFFF" stroke-width="2.5" /></g>
+    <circle cx="120" cy="184" r="24" fill="#FF2D87" stroke="#FFFFFF" stroke-width="5" />
+    <g transform="translate(120 186) scale(0.75)"><path d="M0 12 C0 12 -14 2 -14 -6 C-14 -12 -9 -16 -4 -16 C-1 -16 0 -13 0 -13 C0 -13 1 -16 4 -16 C9 -16 14 -12 14 -6 C14 2 0 12 0 12 Z" fill="#FFFFFF" /></g>
+  </g>
+</svg>

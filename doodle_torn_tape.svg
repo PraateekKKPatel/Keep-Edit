@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_doodletorntape_sh" x="-15%" y="-15%" width="130%" height="130%"><feDropShadow dx="2" dy="5" stdDeviation="3" flood-color="#000" flood-opacity="0.35" /></filter></defs>
+  <style>
+    .ke_doodletorntape_j { transform-origin: 120px 120px; animation: ke_doodletorntape_bl 0.55s steps(3) infinite; }
+    @keyframes ke_doodletorntape_bl { 0% { transform: rotate(-7deg); } 50% { transform: rotate(-4deg); } 100% { transform: rotate(-6deg); } }
+  </style>
+  <g class="ke_doodletorntape_j" filter="url(#ke_doodletorntape_sh)">
+    <polygon points="24,86 216,86 206,102 218,118 208,134 218,154 24,154 34,136 22,120 34,104" fill="#FDE047" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <text x="120" y="130" text-anchor="middle" font-family="'Courier New', monospace" font-weight="900" font-size="26" letter-spacing="3" fill="#0F172A">NOTE // 01</text>
+  </g>
+</svg>

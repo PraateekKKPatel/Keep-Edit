@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_y2kglitchheart_gl" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="4" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs>
+  <style>
+    .ke_y2kglitchheart_c { animation: ke_y2kglitchheart_sh 1.10s steps(3) infinite; }
+    @keyframes ke_y2kglitchheart_sh { 0%, 100% { transform: translate(-6px, 0); } 50% { transform: translate(6px, -2px); } }
+  </style>
+  <g filter="url(#ke_y2kglitchheart_gl)">
+    <path class="ke_y2kglitchheart_c" d="M120 190 C120 190, 48 144, 48 92 C48 64, 70 48, 92 48 C108 48, 116 58, 120 68 C124 58, 132 48, 148 48 C170 48, 192 64, 192 92 C192 144, 120 190, 120 190 Z" fill="none" stroke="#00E5FF" stroke-width="7" opacity="0.85" />
+    <path d="M120 190 C120 190, 48 144, 48 92 C48 64, 70 48, 92 48 C108 48, 116 58, 120 68 C124 58, 132 48, 148 48 C170 48, 192 64, 192 92 C192 144, 120 190, 120 190 Z" fill="#FF2D87" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round" />
+  </g>
+</svg>

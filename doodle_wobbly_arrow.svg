@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_doodlewobblyarrow_sh" x="-15%" y="-15%" width="130%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="2" flood-color="#000" flood-opacity="0.3" /></filter></defs>
+  <style>
+    .ke_doodlewobblyarrow_s { stroke-dasharray: 290; stroke-dashoffset: 290; animation: ke_doodlewobblyarrow_dr 1.60s ease-out infinite; }
+    .ke_doodlewobblyarrow_j { transform-origin: 120px 120px; animation: ke_doodlewobblyarrow_bl 0.45s steps(3) infinite; }
+    @keyframes ke_doodlewobblyarrow_dr { 0% { stroke-dashoffset: 290; } 55%, 86% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 290; } }
+    @keyframes ke_doodlewobblyarrow_bl { 0% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } 100% { transform: rotate(-1deg); } }
+  </style>
+  <g class="ke_doodlewobblyarrow_j" filter="url(#ke_doodlewobblyarrow_sh)">
+    <path class="ke_doodlewobblyarrow_s" d="M38 176 C60 112, 118 148, 126 106 C132 76, 168 68, 194 74" fill="none" stroke="#FF6B00" stroke-width="11" stroke-linecap="round" />
+    <path d="M168 50 L200 74 L172 102" fill="none" stroke="#FF6B00" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

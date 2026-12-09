@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <filter id="ke_y2kneonlightning_gl" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_y2kneonlightning_z { transform-origin: 120px 120px; animation: ke_y2kneonlightning_f 0.95s steps(3) infinite; }
+    @keyframes ke_y2kneonlightning_f { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.08); opacity: 0.72; } }
+  </style>
+  <g class="ke_y2kneonlightning_z" filter="url(#ke_y2kneonlightning_gl)">
+    <polygon points="142,24 68,128 118,128 96,216 174,106 124,106" fill="#A855F7" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round" />
+  </g>
+</svg>

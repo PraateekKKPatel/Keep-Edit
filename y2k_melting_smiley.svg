@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ke_y2kmeltingsmiley_g" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A" />
+      <stop offset="60%" stop-color="#FACC15" />
+      <stop offset="100%" stop-color="#806600" />
+    </linearGradient>
+    <filter id="ke_y2kmeltingsmiley_sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+  <style>
+    .ke_y2kmeltingsmiley_m { transform-origin: 120px 100px; animation: ke_y2kmeltingsmiley_w 1.80s ease-in-out infinite; }
+    @keyframes ke_y2kmeltingsmiley_w { 0%, 100% { transform: scaleY(0.97) rotate(-3deg); } 50% { transform: scaleY(1.06) rotate(3deg); } }
+  </style>
+  <g class="ke_y2kmeltingsmiley_m" filter="url(#ke_y2kmeltingsmiley_sh)">
+    <path d="M52 108 C52 64, 82 38, 120 38 C158 38, 188 64, 188 108 C188 134, 178 156, 176 184 C174 198, 158 198, 156 182 C154 166, 144 162, 138 176 C132 192, 114 206, 108 186 C102 168, 92 166, 86 184 C80 200, 62 196, 62 178 C62 152, 52 132, 52 108 Z" fill="url(#ke_y2kmeltingsmiley_g)" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round" />
+    <ellipse cx="94" cy="96" rx="9" ry="15" fill="#0F172A" />
+    <ellipse cx="146" cy="96" rx="9" ry="15" fill="#0F172A" />
+    <path d="M84 128 Q120 162 156 128" fill="none" stroke="#0F172A" stroke-width="8" stroke-linecap="round" />
+  </g>
+</svg>

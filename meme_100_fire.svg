@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_meme100fire_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#000" flood-opacity="0.4" /></filter></defs>
+  <style>.ke_meme100fire_f { transform-origin: 120px 140px; animation: ke_meme100fire_p 1.10s ease-in-out infinite; } @keyframes ke_meme100fire_p { 0%, 100% { transform: scale(0.96); } 50% { transform: scale(1.07); } }</style>
+  <g class="ke_meme100fire_f" filter="url(#ke_meme100fire_sh)">
+    <path d="M120 28 C144 64, 186 78, 184 134 C182 178, 154 202, 120 202 C86 202, 58 178, 56 134 C54 78, 96 64, 120 28 Z" fill="#FF6B00" stroke="#FFFFFF" stroke-width="7" />
+    <text x="120" y="156" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="900" font-size="68" fill="#FEF08A" stroke="#0F172A" stroke-width="5" paint-order="stroke fill">100</text>
+  </g>
+</svg>
