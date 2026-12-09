@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_comwtfglitch_gl" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="4" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs>
+  <style>.ke_comwtfglitch_g { animation: ke_comwtfglitch_st 0.90s steps(4) infinite; } @keyframes ke_comwtfglitch_st { 0%, 100% { transform: translate(0,0); } 50% { transform: translate(-4px,2px); } }</style>
+  <g class="ke_comwtfglitch_g" filter="url(#ke_comwtfglitch_gl)">
+    <path d="M32 68 H208 V152 H108 L76 184 L82 152 H32 Z" fill="#1E1B4B" stroke="#A855F7" stroke-width="8" stroke-linejoin="round" />
+    <text x="120" y="128" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="48" fill="#FFFFFF">WTF?!</text>
+  </g>
+</svg>

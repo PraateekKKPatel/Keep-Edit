@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_comangervein_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="3" flood-color="#000" flood-opacity="0.4" /></filter></defs>
+  <style>.ke_comangervein_v { transform-origin: 120px 120px; animation: ke_comangervein_p 0.85s ease-in-out infinite; } @keyframes ke_comangervein_p { 0%, 100% { transform: scale(0.92); } 50% { transform: scale(1.12); } }</style>
+  <g class="ke_comangervein_v" filter="url(#ke_comangervein_sh)" fill="none" stroke-linecap="round">
+    <path d="M52 104 Q100 104 100 56 M188 104 Q140 104 140 56 M52 136 Q100 136 100 184 M188 136 Q140 136 140 184" stroke="#FFFFFF" stroke-width="22" />
+    <path d="M52 104 Q100 104 100 56 M188 104 Q140 104 140 56 M52 136 Q100 136 100 184 M188 136 Q140 136 140 184" stroke="#FF2D55" stroke-width="11" />
+  </g>
+</svg>

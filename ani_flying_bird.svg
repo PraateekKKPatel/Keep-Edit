@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_aniflyingbird_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#000" flood-opacity="0.38" /></filter></defs>
+  <style>.ke_aniflyingbird_bd { animation: ke_aniflyingbird_gl 1.10s ease-in-out infinite; } @keyframes ke_aniflyingbird_gl { 0%, 100% { transform: translateY(6px) rotate(-4deg); } 50% { transform: translateY(-10px) rotate(4deg); } }</style>
+  <g class="ke_aniflyingbird_bd" filter="url(#ke_aniflyingbird_sh)">
+    <path d="M38 144 C78 146, 108 122, 134 106 L112 58 C138 66, 156 88, 162 110 C182 112, 198 118, 208 126 C192 138, 168 152, 132 158 C94 164, 60 158, 38 144 Z" fill="#FACC15" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round" />
+    <circle cx="176" cy="124" r="5" fill="#0F172A" />
+  </g>
+</svg>

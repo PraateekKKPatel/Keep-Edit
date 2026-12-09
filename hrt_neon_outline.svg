@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_hrtneonoutline_gl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs>
+  <style>.ke_hrtneonoutline_f { animation: ke_hrtneonoutline_fl 1.40s steps(4) infinite; } @keyframes ke_hrtneonoutline_fl { 0%, 100% { opacity: 1; } 50% { opacity: 0.65; } 58% { opacity: 1; } }</style>
+  <g class="ke_hrtneonoutline_f" filter="url(#ke_hrtneonoutline_gl)">
+    <path d="M120 192 C120 192, 44 142, 44 90 C44 60, 68 44, 92 44 C108 44, 116 56, 120 66 C124 56, 132 44, 148 44 C172 44, 196 60, 196 90 C196 142, 120 192, 120 192 Z" fill="none" stroke="#FF2D87" stroke-width="14" stroke-linejoin="round" />
+    <path d="M120 192 C120 192, 44 142, 44 90 C44 60, 68 44, 92 44 C108 44, 116 56, 120 66 C124 56, 132 44, 148 44 C172 44, 196 60, 196 90 C196 142, 120 192, 120 192 Z" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" />
+  </g>
+</svg>

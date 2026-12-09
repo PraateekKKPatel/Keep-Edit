@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_hrtfountainfloat_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="2" flood-color="#000" flood-opacity="0.35" /></filter></defs>
+  <style>
+    .ke_hrtfountainfloat_h1 { animation: ke_hrtfountainfloat_u 1.80s ease-out infinite; }
+    .ke_hrtfountainfloat_h2 { animation: ke_hrtfountainfloat_u 1.80s ease-out 0.60s infinite; }
+    .ke_hrtfountainfloat_h3 { animation: ke_hrtfountainfloat_u 1.80s ease-out 1.20s infinite; }
+    @keyframes ke_hrtfountainfloat_u { 0% { transform: translate(0, 44px) scale(0.5); opacity: 0; } 25% { opacity: 1; } 100% { transform: translate(-10px, -84px) scale(1.1); opacity: 0; } }
+  </style>
+  <g filter="url(#ke_hrtfountainfloat_sh)">
+    <g transform="translate(120 146)"><path class="ke_hrtfountainfloat_h1" d="M0 14 C0 14 -16 2 -16 -7 C-16 -14 -10 -18 -4 -18 C-1 -18 0 -14 0 -14 C0 -14 1 -18 4 -18 C10 -18 16 -14 16 -7 C16 2 0 14 0 14 Z" fill="#FF2D87" stroke="#FFFFFF" stroke-width="3" /></g>
+    <g transform="translate(102 154)"><path class="ke_hrtfountainfloat_h2" d="M0 14 C0 14 -16 2 -16 -7 C-16 -14 -10 -18 -4 -18 C-1 -18 0 -14 0 -14 C0 -14 1 -18 4 -18 C10 -18 16 -14 16 -7 C16 2 0 14 0 14 Z" fill="#A855F7" stroke="#FFFFFF" stroke-width="3" /></g>
+    <g transform="translate(138 150)"><path class="ke_hrtfountainfloat_h3" d="M0 14 C0 14 -16 2 -16 -7 C-16 -14 -10 -18 -4 -18 C-1 -18 0 -14 0 -14 C0 -14 1 -18 4 -18 C10 -18 16 -14 16 -7 C16 2 0 14 0 14 Z" fill="#FACC15" stroke="#FFFFFF" stroke-width="3" /></g>
+  </g>
+</svg>

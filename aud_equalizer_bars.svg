@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ke_audequalizerbars_g" x1="0%" y1="100%" x2="0%" y2="0%"><stop offset="0%" stop-color="#A855F7" /><stop offset="100%" stop-color="#00E5FF" /></linearGradient>
+    <filter id="ke_audequalizerbars_gl" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="4" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+  </defs>
+  <style>
+    .ke_audequalizerbars_b0{transform-origin:54px 164px;animation:ke_audequalizerbars_eq 0.55s ease-in-out infinite;}.ke_audequalizerbars_b1{transform-origin:76px 164px;animation:ke_audequalizerbars_eq 0.69s ease-in-out infinite;}.ke_audequalizerbars_b2{transform-origin:98px 164px;animation:ke_audequalizerbars_eq 0.83s ease-in-out infinite;}.ke_audequalizerbars_b3{transform-origin:120px 164px;animation:ke_audequalizerbars_eq 0.97s ease-in-out infinite;}.ke_audequalizerbars_b4{transform-origin:142px 164px;animation:ke_audequalizerbars_eq 0.55s ease-in-out infinite;}.ke_audequalizerbars_b5{transform-origin:164px 164px;animation:ke_audequalizerbars_eq 0.69s ease-in-out infinite;}.ke_audequalizerbars_b6{transform-origin:186px 164px;animation:ke_audequalizerbars_eq 0.83s ease-in-out infinite;}
+    @keyframes ke_audequalizerbars_eq { 0%, 100% { transform: scaleY(0.25); } 50% { transform: scaleY(1.05); } }
+  </style>
+  <g filter="url(#ke_audequalizerbars_gl)">
+    <rect x="24" y="64" width="192" height="116" rx="22" fill="#0B0F1A" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="5" />
+    <rect class="ke_audequalizerbars_b0" x="48" y="84" width="12" height="80" rx="6" fill="url(#ke_audequalizerbars_g)" /><rect class="ke_audequalizerbars_b1" x="70" y="84" width="12" height="80" rx="6" fill="url(#ke_audequalizerbars_g)" /><rect class="ke_audequalizerbars_b2" x="92" y="84" width="12" height="80" rx="6" fill="url(#ke_audequalizerbars_g)" /><rect class="ke_audequalizerbars_b3" x="114" y="84" width="12" height="80" rx="6" fill="url(#ke_audequalizerbars_g)" /><rect class="ke_audequalizerbars_b4" x="136" y="84" width="12" height="80" rx="6" fill="url(#ke_audequalizerbars_g)" /><rect class="ke_audequalizerbars_b5" x="158" y="84" width="12" height="80" rx="6" fill="url(#ke_audequalizerbars_g)" /><rect class="ke_audequalizerbars_b6" x="180" y="84" width="12" height="80" rx="6" fill="url(#ke_audequalizerbars_g)" />
+  </g>
+</svg>

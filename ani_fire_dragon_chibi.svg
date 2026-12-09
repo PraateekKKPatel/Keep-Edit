@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_anifiredragonchibi_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#000" flood-opacity="0.4" /></filter></defs>
+  <style>.ke_anifiredragonchibi_f { transform-origin: 158px 132px; animation: ke_anifiredragonchibi_pf 1.20s ease-out infinite; } @keyframes ke_anifiredragonchibi_pf { 0%, 100% { transform: scale(0.75); } 50% { transform: scale(1.16) translateX(8px); } }</style>
+  <g filter="url(#ke_anifiredragonchibi_sh)">
+    <path class="ke_anifiredragonchibi_f" d="M156 132 C176 112, 206 116, 212 134 C206 154, 176 156, 156 132 Z" fill="#FF6B00" stroke="#FFFFFF" stroke-width="5" />
+    <path d="M74 68 L94 84 L112 62 L126 84 C150 88, 166 108, 166 134 C166 164, 140 184, 108 184 C74 184, 52 162, 52 132 C52 108, 60 88, 74 68 Z" fill="#16C45A" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" />
+    <circle cx="122" cy="118" r="9" fill="#0F172A" /><circle cx="125" cy="115" r="3" fill="#FFFFFF" />
+  </g>
+</svg>

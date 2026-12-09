@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><filter id="ke_celribbonbanner_sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#000" flood-opacity="0.4" /></filter></defs>
+  <style>.ke_celribbonbanner_r { transform-origin: 120px 120px; animation: ke_celribbonbanner_w 1.60s ease-in-out infinite; } @keyframes ke_celribbonbanner_w { 0%, 100% { transform: rotate(-3deg) scale(0.97); } 50% { transform: rotate(3deg) scale(1.04); } }</style>
+  <g class="ke_celribbonbanner_r" filter="url(#ke_celribbonbanner_sh)">
+    <path d="M22 96 Q120 74 218 96 L204 124 L218 152 Q120 130 22 152 L36 124 Z" fill="#FF2D87" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" />
+    <text x="120" y="130" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="28" letter-spacing="2" fill="#FFFFFF">CONGRATS!</text>
+  </g>
+</svg>
