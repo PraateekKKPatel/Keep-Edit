@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <radialGradient id="ke_reactlaughtears_face" cx="42%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#FEF9C3" />
+      <stop offset="55%" stop-color="#FACC15" />
+      <stop offset="100%" stop-color="#806600" />
+    </radialGradient>
+    <filter id="ke_reactlaughtears_sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.38" />
+    </filter>
+  </defs>
+  <style>
+    .ke_reactlaughtears_head { transform-origin: 120px 124px; animation: ke_reactlaughtears_lol 1.10s ease-in-out infinite; }
+    .ke_reactlaughtears_tL { animation: ke_reactlaughtears_dropL 1.10s ease-out infinite; }
+    .ke_reactlaughtears_tR { animation: ke_reactlaughtears_dropR 1.10s ease-out infinite; }
+    @keyframes ke_reactlaughtears_lol {
+      0%, 100% { transform: rotate(-6deg) translateY(0px); }
+      50% { transform: rotate(6deg) translateY(-10px); }
+    }
+    @keyframes ke_reactlaughtears_dropL {
+      0%, 100% { transform: translate(0, 0) scale(0.9); }
+      50% { transform: translate(-12px, 8px) scale(1.15); }
+    }
+    @keyframes ke_reactlaughtears_dropR {
+      0%, 100% { transform: translate(0, 0) scale(0.9); }
+      50% { transform: translate(12px, 8px) scale(1.15); }
+    }
+  </style>
+  <g class="ke_reactlaughtears_head" filter="url(#ke_reactlaughtears_sh)">
+    <circle cx="120" cy="122" r="76" fill="url(#ke_reactlaughtears_face)" stroke="#FFFFFF" stroke-width="7" />
+    <path d="M74 102 Q90 84 106 102" fill="none" stroke="#1E1B4B" stroke-width="7" stroke-linecap="round" />
+    <path d="M134 102 Q150 84 166 102" fill="none" stroke="#1E1B4B" stroke-width="7" stroke-linecap="round" />
+    <path d="M76 128 Q120 182 164 128 Z" fill="#7F1D1D" stroke="#1E1B4B" stroke-width="5" stroke-linejoin="round" />
+    <path d="M84 130 H156 L150 144 H90 Z" fill="#FFFFFF" />
+    <path class="ke_reactlaughtears_tL" d="M62 108 C42 114, 34 132, 46 142 C58 150, 74 134, 62 108 Z" fill="#38BDF8" stroke="#FFFFFF" stroke-width="3.5" />
+    <path class="ke_reactlaughtears_tR" d="M178 108 C198 114, 206 132, 194 142 C182 150, 166 134, 178 108 Z" fill="#38BDF8" stroke="#FFFFFF" stroke-width="3.5" />
+  </g>
+</svg>

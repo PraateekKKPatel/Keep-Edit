@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <filter id="ke_badgereclive_gl" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_badgereclive_dot { animation: ke_badgereclive_bl 1.20s steps(2) infinite; }
+    @keyframes ke_badgereclive_bl { 0%, 100% { opacity: 1; } 50% { opacity: 0.15; } }
+  </style>
+  <g stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round">
+    <path d="M26 74 V42 H58" />
+    <path d="M214 74 V42 H182" />
+    <path d="M26 166 V198 H58" />
+    <path d="M214 166 V198 H182" />
+  </g>
+  <rect x="44" y="92" width="152" height="56" rx="14" fill="#0F172A" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="4" />
+  <circle class="ke_badgereclive_dot" cx="76" cy="120" r="12" fill="#FF2D55" filter="url(#ke_badgereclive_gl)" />
+  <text x="138" y="131" text-anchor="middle" font-family="Arial Black, sans-serif" font-weight="900" font-size="30" letter-spacing="2" fill="#FFFFFF">REC</text>
+</svg>

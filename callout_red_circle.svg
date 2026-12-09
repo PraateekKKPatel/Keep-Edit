@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <filter id="ke_calloutredcircle_sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+  <style>
+    .ke_calloutredcircle_c { stroke-dasharray: 540; stroke-dashoffset: 540; animation: ke_calloutredcircle_draw 1.80s ease-out infinite; }
+    @keyframes ke_calloutredcircle_draw {
+      0% { stroke-dashoffset: 540; }
+      55%, 86% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 540; }
+    }
+  </style>
+  <g filter="url(#ke_calloutredcircle_sh)">
+    <path class="ke_calloutredcircle_c" d="M124 44 C178 40, 206 82, 198 134 C190 184, 146 204, 96 196 C46 188, 30 144, 42 96 C54 52, 98 34, 152 50" fill="none" stroke="#FF2D55" stroke-width="11" stroke-linecap="round" />
+  </g>
+</svg>

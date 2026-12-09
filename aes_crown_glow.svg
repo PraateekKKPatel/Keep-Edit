@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ke_aescrownglow_g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF9C3" />
+      <stop offset="48%" stop-color="#FACC15" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <filter id="ke_aescrownglow_sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+  <style>
+    .ke_aescrownglow_cr { transform-origin: 120px 128px; animation: ke_aescrownglow_flt 2.00s ease-in-out infinite; }
+    @keyframes ke_aescrownglow_flt {
+      0%, 100% { transform: translateY(6px) rotate(-3deg); }
+      50% { transform: translateY(-9px) rotate(3deg); }
+    }
+  </style>
+  <g class="ke_aescrownglow_cr" filter="url(#ke_aescrownglow_sh)">
+    <path d="M44 166 L34 86 L84 118 L120 62 L156 118 L206 86 L196 166 Z" fill="url(#ke_aescrownglow_g)" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round" />
+    <rect x="44" y="162" width="152" height="18" rx="8" fill="#D97706" stroke="#FFFFFF" stroke-width="5" />
+    <circle cx="120" cy="134" r="10" fill="#FF2D55" stroke="#FFFFFF" stroke-width="3" />
+    <circle cx="78" cy="142" r="7" fill="#00E5FF" stroke="#FFFFFF" stroke-width="2.5" />
+    <circle cx="162" cy="142" r="7" fill="#00E5FF" stroke="#FFFFFF" stroke-width="2.5" />
+  </g>
+</svg>

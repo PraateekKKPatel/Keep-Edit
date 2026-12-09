@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ke_aesmusicnotes_g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFBCD9" />
+      <stop offset="55%" stop-color="#FF2D87" />
+      <stop offset="100%" stop-color="#00E5FF" />
+    </linearGradient>
+    <filter id="ke_aesmusicnotes_sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+  <style>
+    .ke_aesmusicnotes_n1 { transform-origin: 112px 136px; animation: ke_aesmusicnotes_bob 1.40s ease-in-out infinite; }
+    .ke_aesmusicnotes_n2 { transform-origin: 184px 86px; animation: ke_aesmusicnotes_bob 1.40s ease-in-out 0.40s infinite; }
+    @keyframes ke_aesmusicnotes_bob {
+      0%, 100% { transform: translateY(5px) rotate(-5deg); }
+      50% { transform: translateY(-9px) rotate(6deg); }
+    }
+  </style>
+  <g filter="url(#ke_aesmusicnotes_sh)">
+    <g class="ke_aesmusicnotes_n1">
+      <path d="M84 156 V66 L158 50 V140" fill="none" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M84 156 V66 L158 50 V140" fill="none" stroke="url(#ke_aesmusicnotes_g)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+      <ellipse cx="68" cy="162" rx="22" ry="16" transform="rotate(-18 68 162)" fill="url(#ke_aesmusicnotes_g)" stroke="#FFFFFF" stroke-width="5" />
+      <ellipse cx="142" cy="146" rx="22" ry="16" transform="rotate(-18 142 146)" fill="url(#ke_aesmusicnotes_g)" stroke="#FFFFFF" stroke-width="5" />
+    </g>
+    <g class="ke_aesmusicnotes_n2">
+      <path d="M188 106 V60 L212 68" fill="none" stroke="#00E5FF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="178" cy="110" r="10" fill="#00E5FF" stroke="#FFFFFF" stroke-width="3" />
+    </g>
+  </g>
+</svg>

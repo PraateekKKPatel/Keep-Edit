@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ke_ctasubscribe_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFBCC9" />
+      <stop offset="50%" stop-color="#FF2D55" />
+      <stop offset="100%" stop-color="#9D001E" />
+    </linearGradient>
+    <filter id="ke_ctasubscribe_sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+  <style>
+    .ke_ctasubscribe_pill { transform-origin: 120px 114px; animation: ke_ctasubscribe_press 1.80s cubic-bezier(0.34,1.56,0.64,1) infinite; }
+    .ke_ctasubscribe_cur { animation: ke_ctasubscribe_tap 1.80s ease-in-out infinite; }
+    .ke_ctasubscribe_ring { transform-origin: 170px 134px; animation: ke_ctasubscribe_rip 1.80s ease-out infinite; }
+    @keyframes ke_ctasubscribe_press {
+      0%, 42%, 100% { transform: scale(1); }
+      52% { transform: scale(0.92); }
+      68% { transform: scale(1.06); }
+    }
+    @keyframes ke_ctasubscribe_tap {
+      0%, 100% { transform: translate(24px, 26px); }
+      44% { transform: translate(0px, 0px); }
+      52% { transform: translate(-3px, -3px) scale(0.9); }
+      65% { transform: translate(2px, 2px) scale(1); }
+    }
+    @keyframes ke_ctasubscribe_rip {
+      0%, 48% { transform: scale(0.2); opacity: 0; }
+      56% { opacity: 0.95; }
+      100% { transform: scale(1.8); opacity: 0; }
+    }
+  </style>
+  <g filter="url(#ke_ctasubscribe_sh)">
+    <g class="ke_ctasubscribe_pill">
+      <rect x="20" y="80" width="200" height="68" rx="34" fill="url(#ke_ctasubscribe_bg)" stroke="#FFFFFF" stroke-width="5" />
+      <polygon points="44,103 44,125 63,114" fill="#FFFFFF" />
+      <text x="136" y="121" text-anchor="middle" font-family="Arial Black, sans-serif" font-weight="900" font-size="20" letter-spacing="0.8" fill="#FFFFFF">SUBSCRIBE</text>
+    </g>
+    <circle class="ke_ctasubscribe_ring" cx="170" cy="134" r="14" fill="none" stroke="#FFFFFF" stroke-width="3.5" />
+    <g class="ke_ctasubscribe_cur">
+      <polygon points="166,126 166,174 179,161 190,180 198,175 187,156 204,156" fill="#FFFFFF" stroke="#0F172A" stroke-width="3.5" stroke-linejoin="round" />
+    </g>
+  </g>
+</svg>

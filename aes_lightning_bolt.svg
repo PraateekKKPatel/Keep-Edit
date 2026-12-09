@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ke_aeslightningbolt_g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="35%" stop-color="#FFEC9F" />
+      <stop offset="100%" stop-color="#FACC15" />
+    </linearGradient>
+    <filter id="ke_aeslightningbolt_gl" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_aeslightningbolt_z { transform-origin: 120px 120px; animation: ke_aeslightningbolt_zap 1.10s steps(3) infinite; }
+    @keyframes ke_aeslightningbolt_zap {
+      0%, 100% { transform: scale(1) rotate(-3deg); opacity: 1; }
+      40% { transform: scale(1.1) rotate(3deg); opacity: 0.72; }
+      75% { transform: scale(0.96) rotate(-1deg); opacity: 1; }
+    }
+  </style>
+  <g class="ke_aeslightningbolt_z" filter="url(#ke_aeslightningbolt_gl)">
+    <polygon points="136,24 64,130 116,130 98,216 178,104 126,104" fill="url(#ke_aeslightningbolt_g)" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round" />
+  </g>
+</svg>

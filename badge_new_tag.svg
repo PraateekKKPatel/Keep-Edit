@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ke_badgenewtag_g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFBCD9" />
+      <stop offset="55%" stop-color="#FF2D87" />
+      <stop offset="100%" stop-color="#9D0043" />
+    </linearGradient>
+    <filter id="ke_badgenewtag_sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+  <style>
+    .ke_badgenewtag_w { transform-origin: 120px 120px; animation: ke_badgenewtag_wig 1.40s ease-in-out infinite; }
+    @keyframes ke_badgenewtag_wig {
+      0%, 100% { transform: rotate(-6deg) scale(1); }
+      50% { transform: rotate(6deg) scale(1.07); }
+    }
+  </style>
+  <g class="ke_badgenewtag_w" filter="url(#ke_badgenewtag_sh)">
+    <rect x="34" y="78" width="172" height="84" rx="18" fill="url(#ke_badgenewtag_g)" stroke="#FFFFFF" stroke-width="7" />
+    <text x="120" y="135" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="900" font-size="46" letter-spacing="3" fill="#FFFFFF">NEW!</text>
+  </g>
+</svg>

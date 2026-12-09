@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ke_aesmagicdust_g" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.15" />
+      <stop offset="55%" stop-color="#EEDCFF" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+    <filter id="ke_aesmagicdust_gl" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_aesmagicdust_sw { stroke-dasharray: 240; animation: ke_aesmagicdust_flow 2.00s ease-in-out infinite; }
+    .ke_aesmagicdust_d { animation: ke_aesmagicdust_flt 2.00s ease-in-out infinite; }
+    @keyframes ke_aesmagicdust_flow {
+      0% { stroke-dashoffset: 240; opacity: 0.3; }
+      50% { stroke-dashoffset: 0; opacity: 1; }
+      100% { stroke-dashoffset: -240; opacity: 0.3; }
+    }
+    @keyframes ke_aesmagicdust_flt {
+      0%, 100% { transform: translateY(4px) scale(0.8); opacity: 0.5; }
+      50% { transform: translateY(-8px) scale(1.15); opacity: 1; }
+    }
+  </style>
+  <g filter="url(#ke_aesmagicdust_gl)">
+    <path class="ke_aesmagicdust_sw" d="M36 184 C74 134, 134 152, 198 56" fill="none" stroke="url(#ke_aesmagicdust_g)" stroke-width="9" stroke-linecap="round" />
+    <g class="ke_aesmagicdust_d">
+      <path d="M188 42 L194 58 L210 64 L194 70 L188 86 L182 70 L166 64 L182 58 Z" fill="#FFFFFF" />
+      <circle cx="136" cy="96" r="6" fill="#EEDCFF" />
+      <circle cx="88" cy="144" r="5" fill="#FEF08A" />
+      <circle cx="160" cy="128" r="4.5" fill="#FFFFFF" />
+    </g>
+  </g>
+</svg>

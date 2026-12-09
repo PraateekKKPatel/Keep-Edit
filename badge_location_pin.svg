@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ke_badgelocationpin_g" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FFBCC9" />
+      <stop offset="55%" stop-color="#FF2D55" />
+      <stop offset="100%" stop-color="#9D001E" />
+    </linearGradient>
+    <filter id="ke_badgelocationpin_sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+  <style>
+    .ke_badgelocationpin_pin { animation: ke_badgelocationpin_bnc 1.30s ease-in-out infinite; }
+    .ke_badgelocationpin_rng { transform-origin: 120px 194px; animation: ke_badgelocationpin_rip 1.30s ease-out infinite; }
+    @keyframes ke_badgelocationpin_bnc {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-18px); }
+    }
+    @keyframes ke_badgelocationpin_rip {
+      0% { transform: scale(0.5); opacity: 0.9; }
+      100% { transform: scale(1.4); opacity: 0; }
+    }
+  </style>
+  <ellipse class="ke_badgelocationpin_rng" cx="120" cy="194" rx="34" ry="10" fill="none" stroke="#FFBCC9" stroke-width="4" />
+  <g class="ke_badgelocationpin_pin" filter="url(#ke_badgelocationpin_sh)">
+    <path d="M120 34 C82 34, 58 62, 58 96 C58 138, 120 190, 120 190 C120 190, 182 138, 182 96 C182 62, 158 34, 120 34 Z" fill="url(#ke_badgelocationpin_g)" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round" />
+    <circle cx="120" cy="94" r="24" fill="#FFFFFF" />
+  </g>
+</svg>

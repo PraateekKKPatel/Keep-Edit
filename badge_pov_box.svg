@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <filter id="ke_badgepovbox_sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="4" dy="6" stdDeviation="4" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+  </defs>
+  <style>
+    .ke_badgepovbox_cur { animation: ke_badgepovbox_bl 1.00s steps(2) infinite; }
+    @keyframes ke_badgepovbox_bl { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+  </style>
+  <g filter="url(#ke_badgepovbox_sh)">
+    <rect x="28" y="82" width="184" height="76" rx="14" fill="#0F172A" stroke="#FFFFFF" stroke-width="6" />
+    <text x="108" y="134" text-anchor="middle" font-family="'Courier New', monospace" font-weight="900" font-size="42" fill="#FFFFFF">POV:</text>
+    <rect class="ke_badgepovbox_cur" x="166" y="98" width="12" height="44" rx="2" fill="#00E5FF" />
+  </g>
+</svg>
