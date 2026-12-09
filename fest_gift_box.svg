@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <filter id="ke_festgiftbox_sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+  <style>
+    .ke_festgiftbox_lid { transform-origin: 120px 92px; animation: ke_festgiftbox_pop 1.40s cubic-bezier(0.34,1.56,0.64,1) infinite; }
+    @keyframes ke_festgiftbox_pop {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      45% { transform: translateY(-18px) rotate(-8deg); }
+    }
+  </style>
+  <g filter="url(#ke_festgiftbox_sh)">
+    <rect x="54" y="106" width="132" height="92" rx="14" fill="#FF2D55" stroke="#FFFFFF" stroke-width="6" />
+    <rect x="108" y="106" width="24" height="92" fill="#FACC15" />
+    <g class="ke_festgiftbox_lid">
+      <rect x="44" y="76" width="152" height="34" rx="10" fill="#FFBCC9" stroke="#FFFFFF" stroke-width="6" />
+      <rect x="108" y="76" width="24" height="34" fill="#FACC15" />
+      <path d="M120 76 C94 42, 68 58, 92 76 Z M120 76 C146 42, 172 58, 148 76 Z" fill="#FACC15" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <filter id="ke_memeloading_gl" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_memeloading_sp { transform-origin: 120px 102px; animation: ke_memeloading_r 1.20s linear infinite; }
+    @keyframes ke_memeloading_r { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  </style>
+  <g filter="url(#ke_memeloading_gl)">
+    <circle cx="120" cy="102" r="46" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="12" />
+    <circle class="ke_memeloading_sp" cx="120" cy="102" r="46" fill="none" stroke="#00E5FF" stroke-width="12" stroke-dasharray="110 190" stroke-linecap="round" />
+    <text x="120" y="192" text-anchor="middle" font-family="Arial Black, sans-serif" font-weight="900" font-size="24" letter-spacing="3" fill="#FFFFFF">LOADING...</text>
+  </g>
+</svg>

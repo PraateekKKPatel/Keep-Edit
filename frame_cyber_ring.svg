@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <filter id="ke_framecyberring_gl" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_framecyberring_cw { transform-origin: 120px 120px; animation: ke_framecyberring_r1 3.20s linear infinite; }
+    .ke_framecyberring_ccw { transform-origin: 120px 120px; animation: ke_framecyberring_r2 2.20s linear infinite; }
+    @keyframes ke_framecyberring_r1 { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes ke_framecyberring_r2 { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+  </style>
+  <g filter="url(#ke_framecyberring_gl)" fill="none">
+    <circle class="ke_framecyberring_cw" cx="120" cy="120" r="82" stroke="#00E5FF" stroke-width="8" stroke-dasharray="68 24 24 24" stroke-linecap="round" />
+    <circle class="ke_framecyberring_ccw" cx="120" cy="120" r="62" stroke="#FFFFFF" stroke-width="4.5" stroke-dasharray="42 28" stroke-linecap="round" />
+  </g>
+</svg>

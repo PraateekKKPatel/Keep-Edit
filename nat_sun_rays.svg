@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <filter id="ke_natsunrays_gl" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_natsunrays_rot { transform-origin: 120px 120px; animation: ke_natsunrays_s 6.00s linear infinite; }
+    @keyframes ke_natsunrays_s { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  </style>
+  <g filter="url(#ke_natsunrays_gl)">
+    <g class="ke_natsunrays_rot"><line x1="182.0" y1="120.0" x2="210.0" y2="120.0" stroke="#FACC15" stroke-width="12" stroke-linecap="round" /><line x1="163.8" y1="163.8" x2="183.6" y2="183.6" stroke="#FACC15" stroke-width="12" stroke-linecap="round" /><line x1="120.0" y1="182.0" x2="120.0" y2="210.0" stroke="#FACC15" stroke-width="12" stroke-linecap="round" /><line x1="76.2" y1="163.8" x2="56.4" y2="183.6" stroke="#FACC15" stroke-width="12" stroke-linecap="round" /><line x1="58.0" y1="120.0" x2="30.0" y2="120.0" stroke="#FACC15" stroke-width="12" stroke-linecap="round" /><line x1="76.2" y1="76.2" x2="56.4" y2="56.4" stroke="#FACC15" stroke-width="12" stroke-linecap="round" /><line x1="120.0" y1="58.0" x2="120.0" y2="30.0" stroke="#FACC15" stroke-width="12" stroke-linecap="round" /><line x1="163.8" y1="76.2" x2="183.6" y2="56.4" stroke="#FACC15" stroke-width="12" stroke-linecap="round" /></g>
+    <circle cx="120" cy="120" r="46" fill="#FACC15" stroke="#FFFFFF" stroke-width="6" />
+  </g>
+</svg>

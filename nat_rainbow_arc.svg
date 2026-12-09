@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <filter id="ke_natrainbowarc_sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+  <style>
+    .ke_natrainbowarc_arc { stroke-dasharray: 280; stroke-dashoffset: 280; animation: ke_natrainbowarc_dr 2.00s ease-out infinite; }
+    @keyframes ke_natrainbowarc_dr { 0% { stroke-dashoffset: 280; } 55%, 88% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 280; } }
+  </style>
+  <g filter="url(#ke_natrainbowarc_sh)">
+    <path class="ke_natrainbowarc_arc" d="M40 162 A80 80 0 0 1 200 162" fill="none" stroke="#FF2D55" stroke-width="14" stroke-linecap="round" />
+    <path class="ke_natrainbowarc_arc" d="M54 162 A66 66 0 0 1 186 162" fill="none" stroke="#FACC15" stroke-width="14" stroke-linecap="round" />
+    <path class="ke_natrainbowarc_arc" d="M68 162 A52 52 0 0 1 172 162" fill="none" stroke="#16C45A" stroke-width="14" stroke-linecap="round" />
+    <path class="ke_natrainbowarc_arc" d="M82 162 A38 38 0 0 1 158 162" fill="none" stroke="#38BDF8" stroke-width="14" stroke-linecap="round" />
+    <circle cx="46" cy="166" r="22" fill="#FFFFFF" />
+    <circle cx="194" cy="166" r="22" fill="#FFFFFF" />
+  </g>
+</svg>

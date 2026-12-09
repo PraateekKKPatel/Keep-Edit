@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <filter id="ke_frameaudiowave_gl" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_frameaudiowave_b0{transform-origin:60px 120px;animation:ke_frameaudiowave_eq 0.70s ease-in-out infinite;}.ke_frameaudiowave_b1{transform-origin:92px 120px;animation:ke_frameaudiowave_eq 0.55s ease-in-out infinite;}.ke_frameaudiowave_b2{transform-origin:124px 120px;animation:ke_frameaudiowave_eq 0.65s ease-in-out infinite;}.ke_frameaudiowave_b3{transform-origin:156px 120px;animation:ke_frameaudiowave_eq 0.50s ease-in-out infinite;}.ke_frameaudiowave_b4{transform-origin:188px 120px;animation:ke_frameaudiowave_eq 0.75s ease-in-out infinite;}
+    @keyframes ke_frameaudiowave_eq { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1.1); } }
+  </style>
+  <g filter="url(#ke_frameaudiowave_gl)">
+    <rect class="ke_frameaudiowave_b0" x="52" y="58" width="16" height="124" rx="8" fill="#A855F7" /><rect class="ke_frameaudiowave_b1" x="84" y="58" width="16" height="124" rx="8" fill="#00E5FF" /><rect class="ke_frameaudiowave_b2" x="116" y="58" width="16" height="124" rx="8" fill="#A855F7" /><rect class="ke_frameaudiowave_b3" x="148" y="58" width="16" height="124" rx="8" fill="#00E5FF" /><rect class="ke_frameaudiowave_b4" x="180" y="58" width="16" height="124" rx="8" fill="#A855F7" />
+  </g>
+</svg>

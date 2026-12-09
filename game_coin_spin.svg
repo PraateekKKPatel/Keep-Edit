@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ke_gamecoinspin_g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF9C3" />
+      <stop offset="50%" stop-color="#FACC15" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+    <filter id="ke_gamecoinspin_sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+  <style>
+    .ke_gamecoinspin_coin { transform-origin: 120px 120px; animation: ke_gamecoinspin_spin 1.50s ease-in-out infinite; }
+    @keyframes ke_gamecoinspin_spin {
+      0%, 100% { transform: scaleX(1) translateY(0px); }
+      50% { transform: scaleX(0.18) translateY(-10px); }
+    }
+  </style>
+  <g class="ke_gamecoinspin_coin" filter="url(#ke_gamecoinspin_sh)">
+    <circle cx="120" cy="120" r="74" fill="url(#ke_gamecoinspin_g)" stroke="#FFFFFF" stroke-width="7" />
+    <circle cx="120" cy="120" r="56" fill="none" stroke="#FEF08A" stroke-width="5" />
+    <rect x="108" y="84" width="24" height="72" rx="6" fill="#FEF9C3" />
+  </g>
+</svg>

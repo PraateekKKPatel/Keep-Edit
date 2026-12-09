@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <filter id="ke_memewtf_sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="4" dy="6" stdDeviation="3" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+  </defs>
+  <style>
+    .ke_memewtf_shk { transform-origin: 120px 120px; animation: ke_memewtf_j 0.85s steps(4) infinite; }
+    @keyframes ke_memewtf_j {
+      0%, 100% { transform: translate(0,0) rotate(-3deg); }
+      25% { transform: translate(-4px,2px) rotate(3deg); }
+      50% { transform: translate(4px,-3px) rotate(-4deg); }
+      75% { transform: translate(-3px,-2px) rotate(2deg); }
+    }
+  </style>
+  <g class="ke_memewtf_shk" filter="url(#ke_memewtf_sh)">
+    <rect x="24" y="76" width="192" height="88" rx="18" fill="#0F172A" stroke="#FFFFFF" stroke-width="7" />
+    <text x="120" y="138" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="900" font-size="54" fill="#FACC15">WTF?!</text>
+  </g>
+</svg>

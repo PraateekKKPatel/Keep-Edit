@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <filter id="ke_frameheartoutline_gl" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_frameheartoutline_h { stroke-dasharray: 520; animation: ke_frameheartoutline_tr 1.80s ease-in-out infinite; }
+    @keyframes ke_frameheartoutline_tr { 0% { stroke-dashoffset: 520; } 55%, 85% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 520; } }
+  </style>
+  <g filter="url(#ke_frameheartoutline_gl)">
+    <path class="ke_frameheartoutline_h" d="M120 192 C120 192, 44 142, 44 90 C44 60, 66 44, 92 44 C108 44, 116 56, 120 66 C124 56, 132 44, 148 44 C174 44, 196 60, 196 90 C196 142, 120 192, 120 192 Z" fill="none" stroke="#FF2D87" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+    <path class="ke_frameheartoutline_h" d="M120 192 C120 192, 44 142, 44 90 C44 60, 66 44, 92 44 C108 44, 116 56, 120 66 C124 56, 132 44, 148 44 C174 44, 196 60, 196 90 C196 142, 120 192, 120 192 Z" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

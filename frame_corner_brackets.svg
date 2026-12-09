@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <filter id="ke_framecornerbrackets_gl" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.5" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_framecornerbrackets_br { transform-origin: 120px 120px; animation: ke_framecornerbrackets_p 1.50s ease-in-out infinite; }
+    @keyframes ke_framecornerbrackets_p { 0%, 100% { transform: scale(1); } 50% { transform: scale(0.88); } }
+  </style>
+  <g class="ke_framecornerbrackets_br" filter="url(#ke_framecornerbrackets_gl)" fill="none" stroke="#FACC15" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M34 84 V34 H84" />
+    <path d="M206 84 V34 H156" />
+    <path d="M34 156 V206 H84" />
+    <path d="M206 156 V206 H156" />
+  </g>
+</svg>

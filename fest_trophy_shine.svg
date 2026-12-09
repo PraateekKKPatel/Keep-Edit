@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ke_festtrophyshine_g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF9C3" />
+      <stop offset="50%" stop-color="#FACC15" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+    <filter id="ke_festtrophyshine_sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+  <style>
+    .ke_festtrophyshine_tr { transform-origin: 120px 140px; animation: ke_festtrophyshine_b 1.80s ease-in-out infinite; }
+    @keyframes ke_festtrophyshine_b { 0%, 100% { transform: translateY(4px) scale(0.98); } 50% { transform: translateY(-8px) scale(1.04); } }
+  </style>
+  <g class="ke_festtrophyshine_tr" filter="url(#ke_festtrophyshine_sh)">
+    <path d="M68 62 H42 C42 104 62 118 82 116 M172 62 H198 C198 104 178 118 158 116" fill="none" stroke="#FACC15" stroke-width="11" stroke-linecap="round" />
+    <path d="M68 48 H172 V102 C172 134 150 154 120 154 C90 154 68 134 68 102 Z" fill="url(#ke_festtrophyshine_g)" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round" />
+    <rect x="108" y="152" width="24" height="28" fill="#806600" />
+    <rect x="78" y="176" width="84" height="22" rx="8" fill="#1E293B" stroke="#FFFFFF" stroke-width="5" />
+    <polygon points="120,74 127,92 146,92 131,103 137,122 120,111 103,122 109,103 94,92 113,92" fill="#FFFFFF" />
+  </g>
+</svg>

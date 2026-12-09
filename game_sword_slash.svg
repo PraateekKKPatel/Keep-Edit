@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ke_gameswordslash_bl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#8FF4FF" />
+      <stop offset="100%" stop-color="#00E5FF" />
+    </linearGradient>
+    <filter id="ke_gameswordslash_gl" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_gameswordslash_sw { transform-origin: 70px 170px; animation: ke_gameswordslash_sl 1.20s cubic-bezier(0.34,1.56,0.64,1) infinite; }
+    @keyframes ke_gameswordslash_sl {
+      0%, 100% { transform: rotate(-16deg); }
+      45% { transform: rotate(18deg) scale(1.06); }
+    }
+  </style>
+  <g class="ke_gameswordslash_sw" filter="url(#ke_gameswordslash_gl)">
+    <path d="M52 178 C96 174, 152 134, 198 62 C180 116, 134 168, 72 190 Z" fill="#00E5FF" opacity="0.65" />
+    <polygon points="186,38 198,54 102,150 86,134" fill="url(#ke_gameswordslash_bl)" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" />
+    <line x1="74" y1="122" x2="114" y2="162" stroke="#FACC15" stroke-width="10" stroke-linecap="round" />
+    <line x1="88" y1="148" x2="54" y2="182" stroke="#94A3B8" stroke-width="11" stroke-linecap="round" />
+  </g>
+</svg>

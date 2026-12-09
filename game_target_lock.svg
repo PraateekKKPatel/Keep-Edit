@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <filter id="ke_gametargetlock_gl" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_gametargetlock_rot { transform-origin: 120px 120px; animation: ke_gametargetlock_lock 2.00s ease-in-out infinite; }
+    @keyframes ke_gametargetlock_lock {
+      0%, 100% { transform: rotate(0deg) scale(1.08); }
+      45%, 65% { transform: rotate(90deg) scale(0.9); }
+    }
+  </style>
+  <g class="ke_gametargetlock_rot" filter="url(#ke_gametargetlock_gl)">
+    <circle cx="120" cy="120" r="68" fill="none" stroke="#FF2D55" stroke-width="7" stroke-dasharray="48 22" />
+    <circle cx="120" cy="120" r="34" fill="none" stroke="#FFFFFF" stroke-width="4" />
+    <line x1="120" y1="26" x2="120" y2="74" stroke="#FF2D55" stroke-width="6" stroke-linecap="round" />
+    <line x1="120" y1="166" x2="120" y2="214" stroke="#FF2D55" stroke-width="6" stroke-linecap="round" />
+    <line x1="26" y1="120" x2="74" y2="120" stroke="#FF2D55" stroke-width="6" stroke-linecap="round" />
+    <line x1="166" y1="120" x2="214" y2="120" stroke="#FF2D55" stroke-width="6" stroke-linecap="round" />
+    <circle cx="120" cy="120" r="8" fill="#FF2D55" />
+  </g>
+</svg>

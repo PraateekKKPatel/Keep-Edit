@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <filter id="ke_festfireworks_gl" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ke_festfireworks_fw { transform-origin: 120px 120px; animation: ke_festfireworks_bl 1.60s ease-out infinite; }
+    @keyframes ke_festfireworks_bl {
+      0% { transform: scale(0.35); opacity: 0.4; }
+      55% { transform: scale(1.06); opacity: 1; }
+      100% { transform: scale(1.22); opacity: 0.15; }
+    }
+  </style>
+  <g class="ke_festfireworks_fw" filter="url(#ke_festfireworks_gl)"><line x1="146.0" y1="120.0" x2="206.0" y2="120.0" stroke="#FACC15" stroke-width="7" stroke-linecap="round" /><line x1="142.5" y1="133.0" x2="194.5" y2="163.0" stroke="#FF2D87" stroke-width="7" stroke-linecap="round" /><line x1="133.0" y1="142.5" x2="163.0" y2="194.5" stroke="#00E5FF" stroke-width="7" stroke-linecap="round" /><line x1="120.0" y1="146.0" x2="120.0" y2="206.0" stroke="#FACC15" stroke-width="7" stroke-linecap="round" /><line x1="107.0" y1="142.5" x2="77.0" y2="194.5" stroke="#FF2D87" stroke-width="7" stroke-linecap="round" /><line x1="97.5" y1="133.0" x2="45.5" y2="163.0" stroke="#00E5FF" stroke-width="7" stroke-linecap="round" /><line x1="94.0" y1="120.0" x2="34.0" y2="120.0" stroke="#FACC15" stroke-width="7" stroke-linecap="round" /><line x1="97.5" y1="107.0" x2="45.5" y2="77.0" stroke="#FF2D87" stroke-width="7" stroke-linecap="round" /><line x1="107.0" y1="97.5" x2="77.0" y2="45.5" stroke="#00E5FF" stroke-width="7" stroke-linecap="round" /><line x1="120.0" y1="94.0" x2="120.0" y2="34.0" stroke="#FACC15" stroke-width="7" stroke-linecap="round" /><line x1="133.0" y1="97.5" x2="163.0" y2="45.5" stroke="#FF2D87" stroke-width="7" stroke-linecap="round" /><line x1="142.5" y1="107.0" x2="194.5" y2="77.0" stroke="#00E5FF" stroke-width="7" stroke-linecap="round" /><circle cx="120" cy="120" r="14" fill="#FFFFFF" /></g>
+</svg>
